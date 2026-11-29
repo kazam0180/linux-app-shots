@@ -4,449 +4,449 @@
       "url": "https://pelicanux.github.io/pg/peligames/assets/monitoring.jpg",
       "etag": "\"6af6b3d5-172dd\"",
       "source_sha256": "93486bced400228a54632f3ec45d7b15823d692e036204e1eef6a547d9d30bb7",
-      "avif_sha256": "240a964f0af5c3162ac812edf38007c978fe9629ccf205f1c2b80758052b5f37",
-      "settings_rev": 1
+      "avif_sha256": "457aa0f5adfa863df4911d3cb01c3990c9654017d144271b8f4b0b81e2193f53",
+      "settings_rev": 2
     },
     "022918fdc0ecbcd1": {
       "url": "https://pelicanux.github.io/pg/peligames/assets/nexus.jpg",
       "etag": "\"6af6b3d5-21df5\"",
       "source_sha256": "6e5f0b8daa2d19a45e0accd1610b62b272d319ac493f18c8365d09373e46b606",
-      "avif_sha256": "61a45557c01dddc9292ae554a1b787dc7165d0084e43f463bd2e885e1694a95b",
-      "settings_rev": 1
+      "avif_sha256": "20d97189c7c5563476c1e5d4d7e0563673bad27305d4887196631041e411d718",
+      "settings_rev": 2
     },
     "04ae281e038de3a1": {
       "url": "https://media.pinslip.app/03-three-views-tabs.webp",
       "etag": "\"fdce4950b04d0ad2598d2be3dc3653c2\"",
       "source_sha256": "ec39ca423e18375206ed29c098cdf806421c5551f83238cf9e30cb84f76a9dc8",
-      "avif_sha256": "ba0a7a1cf18eac7c4cc54c3fdbd7ae328f148f57fcc3fc5e31fe69bdb6e446f8",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "053c706708138a70": {
       "url": "https://github.com/bmsuseluda/emuze/blob/main/screenshots/library_collapsed.webp?raw=true",
       "etag": "\"35cf5cba042beb7833ac610685e96747caf25ded2768a273b40fe7ed77ddcf36\"",
       "source_sha256": "c37cb73055bf830c5e17d491acf2bef71dff87703145e65b9b9c46d495c6c683",
-      "avif_sha256": "3a5996f373cc2834dfcd78cee889329f941a30d316d4462ba63f14db9f687a4b",
-      "settings_rev": 1
+      "avif_sha256": "99a540c6cc266c69ad5c007cf7b670d465e25353cffd3c5731639f9b3873c676",
+      "settings_rev": 2
     },
     "07d2336796d789cc": {
       "url": "https://bibletime.info/screenshots/BibleTime-Main-Screen.png",
       "etag": "\"699def8a-7bc8a\"",
       "source_sha256": "7783eb4599bae21f49dfe90cf80757f842444f7b1f8fa6e4e613fcb58b034d37",
-      "avif_sha256": "4d1078d8b6858456e20e4a59a15d9f7cf9ea8b3289f0cb8f1d29e7be8b24e6ef",
-      "settings_rev": 1
+      "avif_sha256": "745d9a23129683b5b8016c844286d4ab2769d6d65095bf60521a28a35256acd2",
+      "settings_rev": 2
     },
     "095d06c46d34fa6d": {
       "url": "https://raw.githubusercontent.com/RafaelGoulartB/Heronite/main/assets/screenshots/year-in-review.webp",
       "etag": "\"06b5270755d51b86263091aa831913f3899bdcf1b529d6ab43dfa4a22738f577\"",
       "source_sha256": "4d5ee1b6d72af03617d2976c2daf53ea445b53b6cda022bd7d10d4ab906e6bf0",
-      "avif_sha256": "802c68c39ac49a8d739a1174fb2bf6305a9a103dfcb277ea8fc18526a4b2a260",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "0a3acbf620315d43": {
       "url": "https://raw.githubusercontent.com/CubicLauncherDevs/CubicLauncher/develop/.github/screenshots/ajustes.png",
       "etag": "\"fbaa1337e0acd336e6c6b96ae202336bde24c69774013540733aebcb36abb285\"",
       "source_sha256": "9918eebe7f6c7ca4c656ddcdacc7aa1c2c872001b319a1e001b1c0af04607553",
-      "avif_sha256": "a4a60d70185dfe2e6122405b52e8cac1cd1dbaa56a25d6041b1177314f1dd879",
-      "settings_rev": 1
+      "avif_sha256": "69b86fe55bedcc65a70e162fcdb2741bd7026442fdd40aaec6fefe0e2176b2fa",
+      "settings_rev": 2
     },
     "0ede546ce9718f7d": {
       "url": "https://raw.githubusercontent.com/aashiashique/ss/refs/heads/main/flashrom/3.webp",
       "etag": "\"c5bf1498225aafe55b91fb14c54e1109ce0149e862224f669ad7157ac0c92425\"",
       "source_sha256": "aa111aa18481b69d0bb981f071d704c44544f557981073539b8d6d753886f99e",
-      "avif_sha256": "0ba5c209546b34c114b72cdb5256c361395bd080ccc759e84a40ccb4661c9691",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "10db29dc99e3d88f": {
       "url": "https://raw.githubusercontent.com/CubicLauncherDevs/CubicLauncher/develop/.github/screenshots/mods-instalados.png",
       "etag": "\"a67d5f40e00095643a9bbe013720a5987246e7302ca502b520a1f0aec1c84eea\"",
       "source_sha256": "3e099d03d46be1d0daf4167b67eb55cc04b86b0f57a180d0ebd6240bca6f3b02",
-      "avif_sha256": "61d4b84fd14a492cb2a9536efe9d393bea25dd26fabcc5b0c748318aad1879cc",
-      "settings_rev": 1
+      "avif_sha256": "74d87f61ede68cc35d48a4d5b141fe36109faa623557037941fb08cceda31071",
+      "settings_rev": 2
     },
     "112c16aad069945d": {
       "url": "https://raw.githubusercontent.com/aashiashique/ss/refs/heads/main/warpinator/7.webp",
       "etag": "\"7066b2bcbbd74b2b11f16fd5d95f96d7cd89736c22330607411948f3f7ee7093\"",
       "source_sha256": "fa7908b42cd5d2f2f50ea3b828507fdfd757537b4020e96a2a8559f194edaca4",
-      "avif_sha256": "b54443442134293be4e11a72bfe8def01ce8d436e3232f48c824b40f88a6e9a0",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "1160927e872e0f5e": {
       "url": "https://raw.githubusercontent.com/RafaelGoulartB/Heronite/main/assets/screenshots/console-settings.webp",
       "etag": "\"4461396c12a6963140a5f75b28d8d2af0c6fad944a017530076cd9dd94d01efb\"",
       "source_sha256": "d95b72f3e393288ff5546ccf6cd772bebe3abac3c2c20ba7861f445caad4bfe1",
-      "avif_sha256": "f82a51907880443dab1d61d7a6f275b8769e94a142154be5c5040073477e19c9",
-      "settings_rev": 1
+      "avif_sha256": "a4b1e784c78313ffe5d47649edcc6946dcd57e6ba1a8055d78db4b050dc784fc",
+      "settings_rev": 2
     },
     "12954ef0068f2a80": {
       "url": "https://eyecansee.montinaro.info/img/devices.webp",
-      "etag": "\"6b0ab3d1-afd6\"",
+      "etag": "\"6b0b4e98-afd6\"",
       "source_sha256": "fafaa02c7dbe2d99cc2f02ce5de89872ef30621573e4f674b017d7f1de775fba",
-      "avif_sha256": "e8d5f80cfbd3aae2ad0cc240580ae535d69f36cbae6fb3936294ce4d85dbbbc5",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "15d9d1daa84c183b": {
       "url": "https://raw.githubusercontent.com/petertzy/markdown-reader/refs/heads/main/docs/markdown-reader.webp",
       "etag": "\"a7767f9dfe3fa2b8cd9bf79700da546cd9fb4c25ad9008cf54c4f11de5f6b2f5\"",
       "source_sha256": "c27d0cb4f0c4506700a60b107db057d3d49f79fb49b036e3e6a5940ff80eee40",
-      "avif_sha256": "59b0d6f7a014cae55280b3435e444c090ddfcf0c9b0e803aafdfe387d8d67559",
-      "settings_rev": 1
+      "avif_sha256": "87a0bd111905485c804db97de10e33c8eb2947d3f07629cda79f51f36f968ee5",
+      "settings_rev": 2
     },
     "162d7982a7b8bc0e": {
       "url": "https://raw.githubusercontent.com/aashiashique/ss/refs/heads/main/flashrom/2.webp",
       "etag": "\"3c7bf9fdc3a9f241faa316f3ff0679f6618ee822a79edb76c01ac3643225ba63\"",
       "source_sha256": "35e3683f338df7201cac49b0c0326acef1548b058428cc51b32191172e867a42",
-      "avif_sha256": "c4ab8504e6b7f694def57ab1255a788a165830d82b7999cb93097e0f3c2fb8c5",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "17bb3e3995e47887": {
       "url": "https://raw.githubusercontent.com/melo-foundation/melo/main/.github/screenshots/row.webp",
       "etag": "\"f83c3e1721529a8125ce0884ee0aeee49b8fefaf2f5e710fa0c5408cde060c68\"",
       "source_sha256": "f424b50613bc74c15cb441af2eeec891f536ba4a096edb9655002ad4bd8b17cb",
-      "avif_sha256": "2047888f6ae0f7376d59a5629d5593c907be695e0245348490ed84d2df2e0fea",
-      "settings_rev": 1
+      "avif_sha256": "aed037b8ba130bf1f373bc41d39ad3a9574482cd4f75ca502c0f1a5f033ff4a4",
+      "settings_rev": 2
     },
     "1881a13a7b634a83": {
       "url": "https://raw.githubusercontent.com/morfredus/ant-renamer-qt/main/docs/screenshots/English/modern-ui-dark-tabs-files.png",
       "etag": "\"d9eabb9cbaf9b4c73c003f420cacd1bce482bda4d893ce73721e39a1f1920678\"",
       "source_sha256": "8981224a6b79e6b97b838f7f3819a0ccb646361cb4d10430ba819008992fd0ab",
-      "avif_sha256": "63ef46fdd826ec8b66c48f7fc11e837c528d5d931ab5150dad5d00b104e1a83a",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "18fece345c008c30": {
       "url": "https://raw.githubusercontent.com/aashiashique/ss/refs/heads/main/xed/1.webp",
       "etag": "\"c28341d97346291427e5b4f9623444dee3b5c55312bd32861050f28b8dc0d232\"",
       "source_sha256": "abf33117e154c5adab3ef11122960420fde8efac2ef6149ea6f0931e50240416",
-      "avif_sha256": "76b2c30446f641c30b289fdafa07f7777abf35c93a79a6b324728c9c50bf15ac",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "1bab716b04dd1893": {
       "url": "https://github.com/Khyretos/3dco-plus/raw/main/images/texture_showcase.webp",
       "etag": "\"6ba0129461324cb2af02d4c6a1cc622bdf98a74de2d9cdcb249002805b53ddc0\"",
       "source_sha256": "b806dce993c2ae770aacbd04d1ad6673742f31590eee6a0006adcfa81336a14f",
-      "avif_sha256": "8642f1bc6b146c40b82a5428392c27a07374a407d3dd9be3985233caa59b3e49",
-      "settings_rev": 1
+      "avif_sha256": "42d79fdd102bbe5882c41d39e9f2db7ed8597277187d929308e11c90163cb4b2",
+      "settings_rev": 2
     },
     "1c15bf92e37b3cd7": {
       "url": "https://waveflow.app/screenshots/desktop/home.webp",
       "etag": "\"8c0646f93efab616bda03ba582fb883c\"",
       "source_sha256": "cc22287d3fbf23b6b2a34868bcf4eaefc79d10b797a45259cbcb2eb1776d22f9",
-      "avif_sha256": "7c96a9e4e4c903867b961ef2d8acc53583446f826af3b506826c26dcbed1b93f",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "1fc812aa1c2de4b5": {
       "url": "https://i.ibb.co/Pv8XJRM9/vn3.webp",
       "etag": null,
       "source_sha256": "bb23425ddb1a08ca100099042dc57fe07a48ae728876208482a54145eeadc2a9",
-      "avif_sha256": "31808cdf52af921c0d50f7ecbc5e5226b7a5fb27ae29116b94866cd8fb41680c",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "20a19ab51c57e0f2": {
       "url": "https://raw.githubusercontent.com/anefzaoui/misterdownloadmanager/main/docs/images/scheduler.webp",
       "etag": "\"7a03f471a6d1f8951a931f1f461176126ab8468da5c82de98371187ea559efec\"",
       "source_sha256": "8049f92501dad41ded57fb30038a3e88c85e191de8adb54322dd5abdac97492e",
-      "avif_sha256": "d4e65af252ef2268224aab945ac39d799c2b6b89a3d14a6afdec70bb0abd2e4d",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "2234520281d42226": {
       "url": "https://raw.githubusercontent.com/aashiashique/ss/refs/heads/main/warpinator/3.webp",
       "etag": "\"048ac49ecec4abd25f54b582db45dceaa52eeeb9f85289298bfabc654acf5974\"",
       "source_sha256": "c3695e79bd5f8c57153b507191b8591f333853500bf017611442586ce267247f",
-      "avif_sha256": "aad56c6d6857474f6790a3e1e410b3f4fe92dc95c5c5523d6df8e156e2c7fd49",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "27c18dbeede193d0": {
       "url": "https://raw.githubusercontent.com/RafaelGoulartB/Heronite/main/assets/screenshots/game-settings-proton.webp",
       "etag": "\"fa7d4f7e1a4250580abcc840ef26f868e64a27c20ff02c72312983e13b9a0437\"",
       "source_sha256": "2204ffb87f28a180904fced166c49b5070e238958e6f57b3cf5fe803e8818d4f",
-      "avif_sha256": "403a08a1e588265eb84bfd99a8e58b7cd89bdfafd29a4c21a8477fbcb1d90984",
-      "settings_rev": 1
+      "avif_sha256": "1efc2122729fb2a736b0f46a0ac7fc37c15ae0546edf7ae2bdd857e41683eddf",
+      "settings_rev": 2
     },
     "2a5cb73b5119d6f9": {
       "url": "https://raw.githubusercontent.com/mfat/sshpilot/main/screenshots/dashboard.webp",
       "etag": "\"8cb51de01ea5786def0523047c9d818c5ae10bf5c51d76d04cf96af36bc548c2\"",
       "source_sha256": "afb0c960fe8359948d7991d2b3f163b61967d909870c91e1f0629340c00a08d7",
-      "avif_sha256": "ddd9b5eabd9565fd91b422a1dd19788a64d53fdfa5e8c7cae9a414a61f4b5b46",
-      "settings_rev": 1
+      "avif_sha256": "767fad389d6541811eec9a1509b9e40a07d810594331c571d964f0bf927c9cd5",
+      "settings_rev": 2
     },
     "30442b201ddfc28d": {
       "url": "https://raw.githubusercontent.com/CubicLauncherDevs/CubicLauncher/develop/.github/screenshots/explorar-contenido.png",
       "etag": "\"efe06f8cf207fa576230723e173d8066bf52ae297d53c7904c3ab6b1766e08ee\"",
       "source_sha256": "a2e6f2fec0d04f0456d7bd7fb797a4ec1828bb8aee0eb6bd6e0a99c26b420918",
-      "avif_sha256": "fd9173a916f082c3f459bfcd3925f80264ade77bb6876ff0afb2e2b831a60858",
-      "settings_rev": 1
+      "avif_sha256": "c60258575faa8700bd441fd8c65756d270237dcf700976490fcdb3740cc11ab1",
+      "settings_rev": 2
     },
     "3469b2ea538818c2": {
       "url": "https://raw.githubusercontent.com/Ferase/SwampSwap/refs/heads/master/images/SwampSwap_Window_Screenshot_01.webp",
       "etag": "\"6550ff7fb3bdcf8a80c9c5381547ff197574903375ba0c34fe7be25a5c970d5e\"",
       "source_sha256": "8de85151869cf228175d2226d714e2d27f9155eb3d417a616de20c9ab0a0bad8",
-      "avif_sha256": "74a49be73974f46ea3f6c3dc7ddc18e8b5d0150a464a55eb6d3013c2f28e525f",
-      "settings_rev": 1
+      "avif_sha256": "03a6b187706dd5395019c793cf011f712a63a88f6140a7a8768eeb5a6a44957e",
+      "settings_rev": 2
     },
     "346e810e798cff6d": {
       "url": "https://raw.githubusercontent.com/iongion/container-desktop/main/website-src/static/img/unified/Build.png",
       "etag": "\"177bb471cc22b68c4bb3e50c2a31ea5130dbef9c578d255f948d9d5e267f95df\"",
       "source_sha256": "bacff85ab75173f970505005245161dad676dd3e11ad95142105658f9583932a",
-      "avif_sha256": "d4a959af142774c60cccb724e2987acffb35d62b7c1a3f9902af80c81008ef26",
-      "settings_rev": 1
+      "avif_sha256": "6ed8ee711168bfdab79c07ee8ed7b110b7eab8a26d2b02947dee650b1e8ff43a",
+      "settings_rev": 2
     },
     "34b7750647f56dd2": {
       "url": "https://raw.githubusercontent.com/deta/surf/main/docs/assets/split-note.webp",
       "etag": "\"d7a100e5a43fec69a58e4b7cdbb62009e2faff4d9a497a9e7ebb8c240249975c\"",
       "source_sha256": "3fc1a9d0c34878c66afcf9b81ced382ffea6c16e97767d7667cba622d6cd53c9",
-      "avif_sha256": "9aa7c5684a7278564a8a14d87263a00b9ac32bcde80944a297ce6eb476e58540",
-      "settings_rev": 1
+      "avif_sha256": "b8dd5a871491c425abb7a5aba95c64c0deb5a92941a49687b5c44f87e06f8dec",
+      "settings_rev": 2
     },
     "352bae5f24d90341": {
       "url": "https://raw.githubusercontent.com/hotlittlewhitedog/BibleMultiTheSonOfMan-AppImage/refs/heads/main/screenshots/som12.webp",
       "etag": "\"1b501ee62a1e64c143e3664aba1db2855a283318226cb33da797e2b3298a9480\"",
       "source_sha256": "71c007333b1c2b6f43cada9bcebd148a6e1b3c295c993560b98a486b60b83bc3",
-      "avif_sha256": "512711a685c29de78515eda9a561e4f8b47c963c045e3658a932886ec8e28bdb",
-      "settings_rev": 1
+      "avif_sha256": "e6ac5eaeb3d18be67ee5c602e09e13f50ce2c01ac9e8098fa041681b7280b21a",
+      "settings_rev": 2
     },
     "3786de4195594541": {
       "url": "https://raw.githubusercontent.com/popovpsk/pawse/main/.docs/screenshots/remote-desktop.webp",
       "etag": "\"7b26ddfe7bf3fbd6921d56f6356aa13491c3e1ab7bb03c4d63c8790bf1169900\"",
       "source_sha256": "66913d7d37de5b345b3d091f297748884c2b38ae3994268c7c2e0d48fde047f5",
-      "avif_sha256": "24b800e403299e2cba9cf1dfb1fdaaaa424c4210b346f8392a11d51d18c290ff",
-      "settings_rev": 1
+      "avif_sha256": "07a4353b6e6956709ed5fe5d2f580dba4352ebe42ca1ae157637e9f9fc0abd1a",
+      "settings_rev": 2
     },
     "38d96447f88c3c74": {
       "url": "https://xiphos.org/media/manual/en/figures/interface_parallel.png",
       "etag": "\"6a99fd88-b186\"",
       "source_sha256": "c72dd3ebeeee2b78db30e1b0c07a0907491bfcd1ace3ab3700d3c55dbe9aa524",
-      "avif_sha256": "f7d0d83437a79a6ba2b9a975c8a1d0fa450d4e31cb5f27bb6dd2c0d5b2db9458",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "3ca1f6bdc890af7a": {
       "url": "https://raw.githubusercontent.com/RetGal/Dayon/refs/heads/master/docs/dayon.screen.webp",
       "etag": "\"9a2029b8a9014e82574e65c417bcb9e69d06d6bd26dceedd59dd6c4abc29850b\"",
       "source_sha256": "0f692cad7101b8dad599644140a368e0438166e13dd457150178da4a37b326e6",
-      "avif_sha256": "1e6b6fbdbb43abf40f96bc8ba7f68dee6e2e3ed9ca4dd2f3f7c8194350c67e01",
-      "settings_rev": 1
+      "avif_sha256": "73306d5fbdb75d680cff45c8cb641f9992ce95f9612ddfe60bf1c9914002aa0d",
+      "settings_rev": 2
     },
     "3f2d63301a7c8450": {
       "url": "https://raw.githubusercontent.com/RafaelGoulartB/Heronite/main/assets/screenshots/console-game.webp",
       "etag": "\"b95c4161ad250d5ab976e6acc1c718ce3aa12622395e40955bf66577db66bea3\"",
       "source_sha256": "f32d362a6ab1ff7211790c2022eafaf634bd5da58c09fc47098ef2ef46da9de3",
-      "avif_sha256": "796801cd19fe6d6c7199484fc6e4bcb2dd384d82f2a9dc891aa4e1912823eada",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "400ba9c851e08e42": {
       "url": "https://misterdownloadmanager.com/assets/screens/progress-dark.webp",
-      "etag": "\"6b0ab1cc-26d8\"",
+      "etag": "\"6b0c2acd-26d8\"",
       "source_sha256": "8e0eef7f993ec429fac9d09b4ba5316b526608c165239bed9df934d5f056f914",
-      "avif_sha256": "293a0138045072c6f112e978274389ade5bb2db3acf4e3c27667d18976f85ea4",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "40a29dd5d73e5bcb": {
       "url": "https://i.ibb.co/6cxVJy1H/vn.webp",
       "etag": null,
       "source_sha256": "4b89fc8ff34f3e5dd776c82288378de39e0140e4049a0cae11995eebaef7fdf6",
-      "avif_sha256": "2581ef779ea222be64e8d6269bf8873daf2d208e7d1f166d27e94e41d102ebff",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "413d395b4bb1cbd1": {
       "url": "https://raw.githubusercontent.com/aashiashique/ss/refs/heads/main/warpinator/4.webp",
       "etag": "\"28554cb25d2399976d9480a5dde1aa3e22d67f6e44f65f7b28f1376810ad3592\"",
       "source_sha256": "4c1bfd5ed6bd7a956f8193bc7cbc8878e21f3f81b07a92e1b9a108031bcc0361",
-      "avif_sha256": "35f32b3859eb0559abca0bb30dfa17c7006e28080247660b8e7173c3e3e3b9a0",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "41e71c38af69426d": {
       "url": "https://github.com/Khyretos/3dco-plus/raw/main/images/network_demo.webp",
       "etag": "\"4a63886424aed4b754e9165b2a2793eb120e74fc78c6a18cd66c7c79ff65e5f8\"",
       "source_sha256": "fbad3030c975d4921a6f7c4c3c8684a03e89df96e8deeb691a8a830ad829ec68",
-      "avif_sha256": "9a61c3903715bc7b349f4a592bda1d23b28182b38dcdfd0c11ad69e70fb5065d",
-      "settings_rev": 1
+      "avif_sha256": "89cc819250f8dd3a7d22315e51682136bf5daf109f815c9a7bf638f90d9166c1",
+      "settings_rev": 2
     },
     "441876843dcd1de0": {
       "url": "https://pelicanux.github.io/pg/peligames/assets/dlssnr.jpg",
       "etag": "\"6af6b3d5-2009c\"",
       "source_sha256": "001f0f31495b6f25ea71ab397bc8614a8c9f86dacb389a1b2b62b9aa3dea635c",
-      "avif_sha256": "f7691a406cf4fbfc59562d8c329371c6b760d7e12b2a914c26ad6400094305d2",
-      "settings_rev": 1
+      "avif_sha256": "d7282d670b5f16d6b4a9ef4a47851e86ab354028b7b374af0dfb0416f756ec95",
+      "settings_rev": 2
     },
     "48668a4ebd0d85f7": {
       "url": "https://raw.githubusercontent.com/anefzaoui/misterdownloadmanager/refs/heads/main/docs/images/video-button-youtube.webp",
       "etag": "\"93ce5e756f7c3680464136d65b9945b98c5a29689b1b0c78b6c42ffb1e2223d4\"",
       "source_sha256": "d96708ae34adebfdf771f1f97c8433a4551190ac02d3c5a7b50af279402cfd68",
-      "avif_sha256": "6cce65ad7a1410cb9dc336a937c454cc9904e6ef40cb0924bf42c3f6d1bee36c",
-      "settings_rev": 1
+      "avif_sha256": "60934ba5fd9246509b420eda9d8c04220929c3ba59c58c08af2d8b703a835729",
+      "settings_rev": 2
     },
     "4b5250c6421a1143": {
       "url": "https://raw.githubusercontent.com/hcet-sudo/neo-appimage/refs/heads/main/assets/neo-rain-1.webp",
       "etag": "\"ea840ab15b921554a5ecd2b685ffe5377537bb62a4144ea2c6d5c6b40e34f416\"",
       "source_sha256": "d8b6c860311aa3e98ac3ee5bcb2e79b848f1fcd723b3ed0428683f638c8784e5",
-      "avif_sha256": "7dd526744202fe7bd8f544e960e5b0f96d2b19c7e9c43aa6a73e20998cc95d0c",
-      "settings_rev": 1
+      "avif_sha256": "4680767fffa2301d79870e7df181c5c7630334171479ace3287c9ddf8a23dc08",
+      "settings_rev": 2
     },
     "4d3de518147b4c4b": {
       "url": "https://raw.githubusercontent.com/jorio/OttoMatic/master/docs/screenshot.webp",
       "etag": "\"c9a062abe4c2ed827ac9248064ff11845682ae10749eb8a0a03413d846f844bf\"",
       "source_sha256": "6d6babae6ff8f08fcdd91604c45b47b6111a5c89c3588a42a63b8a39a1887217",
-      "avif_sha256": "db369af8656ea2acf90c8d3aae4d0e2e42f5e7730222669b41939408f218ce94",
-      "settings_rev": 1
+      "avif_sha256": "3a97178b1806f0bbfc3d5f56802e64cbe504d8858a4d4a8034ca11d5668e8215",
+      "settings_rev": 2
     },
     "4dadd9f6e2dd259f": {
       "url": "https://raw.githubusercontent.com/aashiashique/ss/refs/heads/main/xed/2.webp",
       "etag": "\"4455ca22ff1a5bbfccdbcab9aeb5f23f2f0a3b91c2847b1ef654a320dc402e98\"",
       "source_sha256": "ddf20a3f95ffbecadde6d48c1088e732bef6a46f9786ebbbd6d8be830cac1a88",
-      "avif_sha256": "8a57b05d826c8a41b1b76e9a77bf584fb4c02314e7d70d8f74f1925c05182c12",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "50b8839f871797cc": {
       "url": "https://raw.githubusercontent.com/kimlimjustin/xplorer/master/docs/static/img/docs/themed-xplorer.webp",
       "etag": "\"0358634e88c9c3c29ebc722a34d92aa3a5b645efac47d95e8f3eef3eaf3bbca9\"",
       "source_sha256": "ec206f93de4770800a75fce0f7bf604e825e06009eec0bad29faf7fdf5996025",
-      "avif_sha256": "95e6b8badb6759a3d611b170d39cdb253f65573c627d8cb04561ae11b1ce15c4",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "520ea63430074f4a": {
       "url": "https://raw.githubusercontent.com/wealthfolio/wealthfolio/main/apps/frontend/public/screenshot.webp",
       "etag": "\"81a73126fd25a6bb55be64caa0d24fad0e2ace337a973c63fa91fffe24ccab3e\"",
       "source_sha256": "e26b2de9626f70fa9c566a8a0d0008dd0f812e1b3b1278c3fa95ae8768b5f018",
-      "avif_sha256": "4d010c392774f8e4defaace32f1a3272c32640453c0765416cf4030b5ebfc4f0",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "52809c0e06f2e6a5": {
       "url": "https://raw.githubusercontent.com/RafaelGoulartB/Heronite/main/assets/screenshots/statistics.webp",
       "etag": "\"393c337767cc051cb61aa124bfb11ef213012a51bebfabd5eb40f3d1259a18f5\"",
       "source_sha256": "52e3ca5f4168c3fc16f34fc939d6f1ba58fc5f524269fc1d2d03c5a7c5f0ee09",
-      "avif_sha256": "cfe8844aafd2f8c1bfd78757bce6fa1a43bf080ab662e5c73f052e70a8d02c1d",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "5398ae280a6bcd47": {
       "url": "https://kate-editor.org/images/kate-window.webp",
       "etag": null,
       "source_sha256": "7f60a1401e8683a91501547bf1c4f7b8e261ec8a5b64e6cd0610e65a19e70650",
-      "avif_sha256": "ea31271e827ded09b3aa74660696cfa4482ea150a53d1867777c2fbe56b897df",
-      "settings_rev": 1
+      "avif_sha256": "17245ace085401027b4e3ebf6f0aedd3d2a5aef8140c3380ed5f86953863afb0",
+      "settings_rev": 2
     },
     "5602efe276686c49": {
       "url": "https://github.com/user-attachments/assets/d916b3d9-ebbd-462a-889d-df3916cc2681",
       "etag": "\"f02cdf8ac2075e3b6fbefbd2b06429c1\"",
       "source_sha256": "adffe02abb4bfcf1e24f0a91395c81beefbefadf2fa7d7957ceee1b47868d1c6",
-      "avif_sha256": "46ed72ad79a0417b608408791b6b96d58dcd8cea42e0cbcbde9f463fe2ef4086",
-      "settings_rev": 1
+      "avif_sha256": "85beeb963ca92e9f9194715d07c7a680462cea98a801958c904c8b487a0f71ea",
+      "settings_rev": 2
     },
     "56b52e7bea90ae62": {
       "url": "https://aisketch.wanrenhao.me/screenshot-en.webp",
       "etag": "\"b0660289a792e2f46716dda8acbcbf92\"",
       "source_sha256": "0eea896947d0b900975ff80d5ea3e1ac0b5e0d9e1c5bc3deeffac6c3fce5f5c9",
-      "avif_sha256": "929d220f6238c9796a00cd7ef226f44d931b5b1ab86d765f9553b620cd44d24a",
-      "settings_rev": 1
+      "avif_sha256": "bbc50553071954f989110970f917496c9cd2f4e983cb22b57b0944fb97f7e7c4",
+      "settings_rev": 2
     },
     "56da24fa1711938f": {
       "url": "https://raw.githubusercontent.com/vikdevelop/SaveDesktop/main/data/screenshots/save_page.png",
       "etag": "\"39a5e9faeef9e8950d91d69978aa17072719047afeed0b56d5adb0a575f532ed\"",
       "source_sha256": "b933e4bdc31be63775c2891583f2a93cece2bf8d932d8ccfc0047ccecae43231",
-      "avif_sha256": "d966ac2f88eb066702df02ded3d69fca1d71ff219236fce542da03d9f69795b7",
-      "settings_rev": 1
+      "avif_sha256": "fec14c332323ce3f83ff0fff0c4df63ae8de76efb7d74fb5559a1baa9c526aa8",
+      "settings_rev": 2
     },
     "5bbe5d123cc1139b": {
       "url": "https://raw.githubusercontent.com/Ferase/SwampSwap/refs/heads/master/images/SwampSwap_Window_Screenshot_02.webp",
       "etag": "\"ee8fa245acd39ed268a473d6c69d9f43f2559fb2c0212b53eab0a3783e2b5797\"",
       "source_sha256": "4a78ee5a3c9cc9766ee6ee6636c4de987649f6889f25a640266a4b51d13ce5f9",
-      "avif_sha256": "cca9a2060513eb0fe1279011c0a6483e702851afea5ac78ef590d44fd7e5ca15",
-      "settings_rev": 1
+      "avif_sha256": "6d42fce5e9b67e34561bf4f22b3274240daab1fa3c83d72a92520652000b2692",
+      "settings_rev": 2
     },
     "5c4608a57f2c8f0b": {
       "url": "https://raw.githubusercontent.com/kurobayomi/kurobayomi/main/docs/images/listing/08-search.webp",
       "etag": "\"81b8d86cfbc2ec991088e41a6fd9c0183760f8461f812732000d49cc2c1b5d10\"",
       "source_sha256": "ead398703d9ebd81cd6e759d3514ac20026a79965da0277b194d7c684bee7438",
-      "avif_sha256": "6a49b9d5d30b2f92914f20757ee4a8e674e4ffa4877edabcbaa90509fcfa58bc",
-      "settings_rev": 1
+      "avif_sha256": "84d75dd94d13273c4218299dcce4e525f04dc32743272d77b83ef520fe0e6d0f",
+      "settings_rev": 2
     },
     "5de9ab743ef1e0f6": {
       "url": "https://citadel.page/screenshot-light-1200.webp",
       "etag": "\"ccf1c203182d45f3fb66df27a03adb9a\"",
       "source_sha256": "d054f8e4b058256b9bfcc01c7fbddd437a993e92417e9bfc010d68bf7c4c5c2d",
-      "avif_sha256": "9d70c1dcca96507e1e35525cff59773248fa1f0e45741eb747cfd2c04cdfa1a1",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "6031c6a1d9a08573": {
       "url": "https://raw.githubusercontent.com/basharovV/musicat/main/docs/smart-query.webp",
       "etag": "\"a5fa6bff250ce93ed548f368bef089d8f0a220433784ce234d4d354cc3d615bf\"",
       "source_sha256": "12fb71eea7d9eaecc023777153297712efd124972f542be39c660879e9456ef5",
-      "avif_sha256": "bca15ab348f5e17c78a7c437bced44d0ba42c308b0fbda223653bfac502b9636",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "6276f3717239d064": {
       "url": "https://github.com/Johnbatey/bible-song-pro-studio/raw/main/assets/screenshots/console-shot.png",
       "etag": "\"0e43585c931cc7262666c08ccd8043b8b8f80ee46667886e0eecf480774f125a\"",
       "source_sha256": "3dbae638e946857e8f1111f212cf4cab5881ec1992eae28bd53f6abfc4b61c25",
-      "avif_sha256": "0daed74d565382c33eeef3a553ed4b13c557ee702f73c3d31fbd710c446fb2d7",
-      "settings_rev": 1
+      "avif_sha256": "75268ac8a5b0a94397f0a49f4db32ea94b5af537ff6f00bb215ade7c17c2d8df",
+      "settings_rev": 2
     },
     "632432247f0f21f7": {
       "url": "https://raw.githubusercontent.com/aashiashique/ss/refs/heads/main/xreader/3.webp",
       "etag": "\"99aee842b33b79c06d5f1591e5e4b02cf3968407c59b3451e8d4d968a3d1cf40\"",
       "source_sha256": "261ba25cb70ce5e20f9fb6459286c6a91151ffeb88e76eb8d53c13ea3bfb98b1",
-      "avif_sha256": "22f0fecccdeefbc66a54d499de0d9875f5a697ed0c5822adb5b3d82b331c3308",
-      "settings_rev": 1
+      "avif_sha256": "5d4386ac7deb9e460ecf6204f80cf0a0da359b2763c2a8b00fd41cd333f82047",
+      "settings_rev": 2
     },
     "633e2212193006a6": {
       "url": "https://raw.githubusercontent.com/bmsuseluda/emuze/refs/heads/main/screenshots/library.webp?raw=true",
       "etag": "\"a3c974d57055c709ba2ecf79abad83b087243259ea8bb121274590a225372546\"",
       "source_sha256": "fe5da793b28b48d03896e0f09ba73057e4efba1a6111a74113309478440459eb",
-      "avif_sha256": "d58246e6bf69f7d74defcc3fb76f437e2dc743dfef1f5fc9fb4a81e443c8b2d0",
-      "settings_rev": 1
+      "avif_sha256": "7ffb5b465bf29768ab07cdc2615819758a4ccd10c486678f4950211a3de75e69",
+      "settings_rev": 2
     },
     "644b1db430d7ab9e": {
       "url": "https://waveflow.app/screenshots/desktop/tag-workshop.webp",
       "etag": "\"ace6efd15fe8a1ff70e917687d4479e8\"",
       "source_sha256": "06b05c572aab49bcd31b1f40c851e50b0cf1d9c57bc9394b86e2042b1dc4ef36",
-      "avif_sha256": "a4df1bc3abc65beaf50a65c094432cf0bc697fda879b49ccfaa27f363c0289d1",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "654f6e7827998315": {
       "url": "https://raw.githubusercontent.com/OpenTubeX/opentubex.github.io/master/src/assets/screenshots/opentubex-3-dark.webp",
       "etag": "\"e4a3240cc356a931f91f29f88240f0b4e576b4288281cfa4e89f267e28316c42\"",
       "source_sha256": "1fb581c8ff7c408a32e878c8f71ae89098f32e96240bba9c28706a042711ae3f",
-      "avif_sha256": "8412df5e8e15fdb2f7e907d52b055a2c36a08310cd49f7da1f77445e5ccbc2b7",
-      "settings_rev": 1
+      "avif_sha256": "72cf54efaa1efb624add9f0c5dd5f404203d5ef7f00e9a736e47ac72cb631d92",
+      "settings_rev": 2
     },
     "66737b00e88a389e": {
       "url": "https://pelicanux.github.io/pg/peligames/assets/themes.jpg",
       "etag": "\"6af6b3d5-12792\"",
       "source_sha256": "92168350c6dd0f99b9f554fb1e56dad838754eef281b090a66c3ae3280a7bc27",
-      "avif_sha256": "6f98ef9dbd991038be79305c42765616b55ab8bde38ee7009f0999ee0a6c1664",
-      "settings_rev": 1
+      "avif_sha256": "ce721e0b4d80bba45363d3a058907acd9b60f342956bca28c88379ce24752efd",
+      "settings_rev": 2
     },
     "69dc16702e0e5766": {
       "url": "https://raw.githubusercontent.com/klNuno/accshift/main/.github/assets/demo-switch.webp",
       "etag": "\"ed1176a4e45afe98565eec0566c63fadbe9733eb68bb4b0b3e1066802994b657\"",
       "source_sha256": "d8ba9075ca184b5d74613b2e96dec67a783a558a161897afef68e2f48b62b0c2",
-      "avif_sha256": "e3f3240c1333b853fe66e7a3beb4d645f5735010561a807db073d0ef46302def",
-      "settings_rev": 1
+      "avif_sha256": "056bd491a6b3b34e7131d84d8b0b1dc80b323dbb5d6258f7809977665204b0a6",
+      "settings_rev": 2
     },
     "69f9ff0a6a39abdb": {
       "url": "https://raw.githubusercontent.com/popovpsk/pawse/main/.docs/screenshots/cover_view.webp",
       "etag": "\"7ca2733b0e7ddc433b9cf07edc714c2c2c574862028952f20a1ac434892ea5dd\"",
       "source_sha256": "c444c85b603d8c8ac64e08b60c85fab8dae2b1b3adedde8f87102c1d4e570319",
-      "avif_sha256": "ad341480bc6566ee2d145fc8349acf1d87288e7f9805ce91b7cdd5ae43852a6b",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "6c165265c1a42380": {
       "url": "https://raw.githubusercontent.com/aashiashique/ss/refs/heads/main/warpinator/5.webp",
       "etag": "\"6767c14ae462468d88d708f5eb1a6d93654fa3afeab61bfde62df2f335c2076d\"",
       "source_sha256": "ac247a61ce6abbc1bfe5d043331f1413d080d8214b32be016f36c08f198328c2",
-      "avif_sha256": "8f3ac2d38de9af5c83ed2b636ccd6ca7b34caca97f7d94d20aa94757dbcfbdb8",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "6d42af8b63102d4c": {
       "url": "https://raw.githubusercontent.com/CubicLauncherDevs/CubicLauncher/develop/.github/screenshots/crear-instancia.png",
       "etag": "\"bce2483e9d5e36972f761b1290aa5bb3813f074629c700c84f3a41f04f7cbca5\"",
       "source_sha256": "a924f3a66f836203a6b03f1fd56d3f60f32f3ebfe87e42994d42606046939329",
-      "avif_sha256": "d45503a926cb0991d63296766d1598164f91623bf3773db119dbada9567f7086",
-      "settings_rev": 1
+      "avif_sha256": "48566dae2235ac53692f0fe7ca4f60782c948d10060b506b8f2744039be0c760",
+      "settings_rev": 2
     },
     "704bcda10b09acbe": {
       "url": "https://raw.githubusercontent.com/anefzaoui/misterdownloadmanager/main/docs/images/progress-torrent.webp",
       "etag": "\"35e0a9550c7efafc73116af2595af99a98e1a961fcfafc7279227e5b4b335887\"",
       "source_sha256": "cfe5ec9dce31f5e87065d6addf94fa2adf58ed111e676ce8dca779d112a90281",
-      "avif_sha256": "fed59708b27fa703eefadcdd34693d775448b4c5b4eabe8bdf667ab560d18b21",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "718d39ab92c37c97": {
       "url": "https://raw.githubusercontent.com/klNuno/accshift/main/.github/assets/demo-organize.webp",
@@ -459,330 +459,330 @@
       "url": "https://www.pitivi.org/i/screenshots/2020.05.png",
       "etag": "\"0fc0fe0967eda867ddc4d58269622ec075c786b01d35813fe9ca2d9d04ab12a6\"",
       "source_sha256": "210e7bb9ad5c316e9b46540752006d09881dfc28dfb0f868269818ddc155d3df",
-      "avif_sha256": "6f6af7fda540f1c81795514defa7a2110324a4a696eca803a404d13c23f672fa",
-      "settings_rev": 1
+      "avif_sha256": "3cde3215ff1927b487f0a9cfa924d0caacf85d3ec00cd2121726cd728c09417a",
+      "settings_rev": 2
     },
     "7b3fc7bf0f856d9e": {
       "url": "https://raw.githubusercontent.com/CubicLauncherDevs/CubicLauncher/develop/.github/screenshots/instancia.png",
       "etag": "\"7fe49172d61a3dee370f861514235e4d95cdc54084219433631a77802f826a48\"",
       "source_sha256": "1ce025ce6dcd4031d0f435d45a7349678991e6c94581188371718ebfd50b16d9",
-      "avif_sha256": "5bc5b99db76bac912ce45b37a2b6e54a319d79ce9d25709db395ca0b8bdfc39d",
-      "settings_rev": 1
+      "avif_sha256": "1fb39f72658f85fc6b9c9f1aa43f532123dd215335bdc5cb3e9a9d1c22c9858c",
+      "settings_rev": 2
     },
     "7b61b4a1bf76e04f": {
       "url": "https://raw.githubusercontent.com/basharovV/musicat/main/docs/musicat-aug-2024-promo.webp",
       "etag": "\"37b8357568587750a4b1f02588051d865f6f5ed1b403afd4845b7ab20a4fc095\"",
       "source_sha256": "353fcef84d7fe5197bb6f48c36b6d040ea53b4165e53ca6a9bc041d4064394c2",
-      "avif_sha256": "fad9bc1e6c06dbe7ddb123037fccce2ecf7d21a8ed7d57afe7b276168ba384a0",
-      "settings_rev": 1
+      "avif_sha256": "06aa80e6363ae9b981c82da781f9e8b2d714182acf88116673e97a3f17c8d428",
+      "settings_rev": 2
     },
     "7b7e07a856e3e96c": {
       "url": "https://eyecansee.montinaro.info/img/grid.webp",
-      "etag": "\"6b0ab3d1-b99e\"",
+      "etag": "\"6b0b4e98-b99e\"",
       "source_sha256": "827e02536175a7d2b8c3b687fb113ea6528e7b78e6c3c058dbb3ae4d00d945ea",
-      "avif_sha256": "417cac1886daa91fbaecee2a77246878c4873cde19bf47ca1ebca40284043715",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "7bbc0d87936eeae5": {
       "url": "https://raw.githubusercontent.com/aashiashique/ss/refs/heads/main/imsprog/2.webp",
       "etag": "\"1fae9aa75341c19619386976764e4f645424de644a0f7d3116ac131efbf9f084\"",
       "source_sha256": "aac2624ff5a17e6d9ce24fbe0eda6d12fa6af4d54c2b4562f2d22404199f0197",
-      "avif_sha256": "c3e92e8f23ba073cd97f6ce7a1fef6ebf38ed93ca21b48aa15c80ccad63c1da0",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "7d85cc5b30378593": {
       "url": "https://github.com/Johnbatey/bible-song-pro-studio/raw/main/assets/screenshots/greek-hebrew-study.png",
       "etag": "\"cc9c269812bc49658a2a8996403ae7ccdd5d9bec5984eddc739b877a7ec48754\"",
       "source_sha256": "353f0607dd1f4173c9c6d1469c81bb57b295d9df7d7d1102610a2f34c509597d",
-      "avif_sha256": "21ec729358bbc827163f60792f255cc70d4a76a677efdc3bcd7d1db1148c9165",
-      "settings_rev": 1
+      "avif_sha256": "a2759bbf8001897475aac43e878f65c0d0f891ebccf5ec1e2cf1434d68e7b1c0",
+      "settings_rev": 2
     },
     "7f05238809d406df": {
       "url": "https://raw.githubusercontent.com/aashiashique/ss/refs/heads/main/warpinator/1.webp",
       "etag": "\"a49b80341d085f48f4bd55535c0f240c896e7e4bf2ead8606613621a588806ec\"",
       "source_sha256": "cd214bb00b7e78b9d5c07211f8139d8033135084756bfd2591dd72acb045180f",
-      "avif_sha256": "98fb6a79bd1ca88f61a5c7ba735826ebc5e84691e4d943764bfb17d7868e7a47",
-      "settings_rev": 1
+      "avif_sha256": "26682cfab0cb6f1a02bad2c61b8e7957f319372f5af021f61cd840fd469ae7b1",
+      "settings_rev": 2
     },
     "7ff1696ec73089b6": {
       "url": "https://eyecansee.montinaro.info/img/model-3d.webp",
-      "etag": "\"6b0ab3d1-2994\"",
+      "etag": "\"6b0b4e98-2994\"",
       "source_sha256": "82545d56591dbac9f3c50e4d7fdb505e34063eaeef517cc53ea09cf1ea207254",
-      "avif_sha256": "244d04439147660b090976e2da526e11897ae1d2d8f506f10298146ff2421933",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "80b654072160b839": {
       "url": "https://eyecansee.montinaro.info/img/cad-drawing.webp",
-      "etag": "\"6b0ab3d1-3792\"",
+      "etag": "\"6b0b4e98-3792\"",
       "source_sha256": "e7fee525250a09062a8cf559f873772d309f3eff70f1bddd5d2907834a89a55d",
-      "avif_sha256": "937b02b588d9f28ef7a95bb5dfbee28133da8b7f1c9136f3915f782a72a92343",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "86480f0367ca26fa": {
       "url": "https://raw.githubusercontent.com/OpenTubeX/opentubex.github.io/master/src/assets/screenshots/opentubex-2-dark.webp",
       "etag": "\"11523e1121eea76a76ed2ba8b3ea123bdd98ff6de3cf82c95edff5ffc4c410ad\"",
       "source_sha256": "afe684bb1abec5ab40e7f1601473d33a3ed9da0de8c7729a496d24e8426b3bcd",
-      "avif_sha256": "bffcbaf5bb99bda137d3ae8c4a3eb129e19b7e55f8593c8cfa80484963df4f50",
-      "settings_rev": 1
+      "avif_sha256": "06c362c6c87d5fa24a32a62c2e4a1b6216a94378888ebf4dd05439ae47293223",
+      "settings_rev": 2
     },
     "86d3ceeafedfce7d": {
       "url": "https://xiphos.org/media/manual/en/figures/interface_parallel-separate.png",
       "etag": "\"6a99fd88-2365d\"",
       "source_sha256": "ba21d22eaa6873f05cc87118d77651c2c89fd9af0270468ec2202ab7c09e71f0",
-      "avif_sha256": "a7f4e350862f4509ad372a317656e736ea3017638d789dffc6a8782a1d9eb35a",
-      "settings_rev": 1
+      "avif_sha256": "9ca62b4ed430ae264ae9ce5d5a32f8f81875f3001fba2021581a4cfaa11b8731",
+      "settings_rev": 2
     },
     "8ae377a25c7a0ac7": {
       "url": "https://raw.githubusercontent.com/aashiashique/ss/refs/heads/main/imsprog/3.webp",
       "etag": "\"bc973a4256e2889ee113a4f4089401ce4cd00853cc7298df164f8546a97083ef\"",
       "source_sha256": "ad8afd5d81f3a5fbf1f08d522c1da2126979a614d29940b9f1f522fb5f6330dd",
-      "avif_sha256": "7712e9cefe08f53bc9a250126549a448b4e376651903ea44a138a02844630b2a",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "8f6fe7ad17b605f4": {
       "url": "https://raw.githubusercontent.com/hcet-sudo/neo-appimage/refs/heads/main/assets/neo-rain-2.webp",
       "etag": "\"e2ddf2dc82370dabde1adeaa20d386754188fcf2518d9b1ed8750fb5edd0c67e\"",
       "source_sha256": "eb08e650e92cc272414ec4d0741a076face575b306a4bdc193a4adb5d5cc034a",
-      "avif_sha256": "f9f5f74d9d58f27cc464ffe0da7b98bdee882cf074ffc67ee2569cab6466f23e",
-      "settings_rev": 1
+      "avif_sha256": "c2bb13d229fdf2a6cb95d202b540331389476b897e31c50a8533f099184d03fd",
+      "settings_rev": 2
     },
     "920e690f0937c600": {
       "url": "https://raw.githubusercontent.com/Kieirra/murmure/main/public/murmure-demo.webp",
       "etag": "\"655744ea23f1d205fa37757de903cd20c3c5be6f0607a0cc716abdd1668bbd1d\"",
       "source_sha256": "cdec50322aeab6a7f1371bcecaee75dd208c5e502a34baf6139c108b9001d848",
-      "avif_sha256": "b224e14e1265acfd4fc857634ae681c503d175e88b10e41c1727827e68021f31",
-      "settings_rev": 1
+      "avif_sha256": "d1254b7371d76b8eaae3ebda4b3e41da58c6503ad58d7ed6ea9b8fed5f680c4e",
+      "settings_rev": 2
     },
     "93bffb5a5c63c693": {
       "url": "https://raw.githubusercontent.com/hotlittlewhitedog/BibleMultiTheSonOfMan-AppImage/refs/heads/main/screenshots/som11.webp",
       "etag": "\"a3d2c420e2cc51ba55f5be0a8e8991f0ebc98c2e055615d357eca210841932e8\"",
       "source_sha256": "96b9b87a03f8432c4adf80f02f362a005d9be9679338be53cfb4664e8fb10b74",
-      "avif_sha256": "59919435a4ce96b451e514945f63c21315553ea7c374e6b75d942a38c2132446",
-      "settings_rev": 1
+      "avif_sha256": "45fa551e36761c1af0cb2ba22eca00924982dd1dd33952fd1cdccd6beaaaf226",
+      "settings_rev": 2
     },
     "94e01e9496eb15b4": {
       "url": "https://user-images.githubusercontent.com/67564416/206095394-b00bab7f-a016-4908-8a48-3c3ecb158e1b.png",
       "etag": "\"6aa4ca0732d59d1040570abb553c21f2\"",
       "source_sha256": "9c02084e57957da97b86c3f98e9416165af28e2c8ddd8ce78f25e444260523e8",
-      "avif_sha256": "d0f0a2254423ddd628c73d6199a9c774e32cfb4e3d3c93758ec937f842dfa020",
-      "settings_rev": 1
+      "avif_sha256": "666e7000ff9d80b566562a9ac8ed2c88874674a3cd066c2cf8b6321655804fb7",
+      "settings_rev": 2
     },
     "98bdbba95a8d739f": {
       "url": "https://raw.githubusercontent.com/OpenTubeX/opentubex.github.io/master/src/assets/screenshots/opentubex-1-dark.webp",
       "etag": "\"6d6502aed9f80aac9a9855b5e14f0e1e062917e9b9b2d294d4cb3d0192a7da67\"",
       "source_sha256": "e797496ec6fab40d461af58dfaf656ade6589321f77327c1f8b4c0c85069bdbc",
-      "avif_sha256": "5dc75e274ce933bc279cabea08c02653815715244d31f73987339a1eed03021e",
-      "settings_rev": 1
+      "avif_sha256": "f9913f2f81c5ff0d1fe36de5940023d19adbcf61da66876bb7c7bf638e8c3237",
+      "settings_rev": 2
     },
     "98bf663a343c6eb6": {
       "url": "https://raw.githubusercontent.com/intermission88/SedotDeck/main/docs/screenshots/1-my-apps.webp",
       "etag": "\"02a66ecffe029223a88f5af328af9f3e5fedebafc650ef3b6a56ac6de11352bc\"",
       "source_sha256": "bc3fa389f373e6c18f28587f12e47491eb6889ca3aa9209fdd30b7cf89d9fa8d",
-      "avif_sha256": "409ca37dfeaaa7781cb1955dabb5531ade6ce642a0457c6a427e85d50ef2622b",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "9a63c8dd07c8ac06": {
       "url": "https://eyecansee.montinaro.info/img/video-convert.webp",
-      "etag": "\"6b0ab3d1-912e\"",
-      "source_sha256": "a4836afd1dab233f28f012de15dbb40da70be6de37167a96b3a109978a5d4cde",
-      "avif_sha256": "e862266c94557a5c15f7b7d4b8c140ed5ec5a746c7b5d812fa3481e76408a666",
-      "settings_rev": 1
+      "etag": "\"6b0b4e98-8a0c\"",
+      "source_sha256": "1b3bf45bc2ad75e53aa8c5941bde5c52684bf1b91d951322d58ec8f480c46235",
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "9af71777a307db6e": {
       "url": "https://raw.githubusercontent.com/aashiashique/ss/refs/heads/main/imsprog/5.webp",
       "etag": "\"99747cb8c92583b3257dbdb5e7ea07941d1becd16b0f9865b41d1a48ef07c19d\"",
       "source_sha256": "b5de1b34800acc0186535f1ad521a5f4a24b82c0a7572d33448aea85d0217225",
-      "avif_sha256": "915cfdffd9cb2c38e1d4f0eb0be7178c3ab422775d8894abb5d31f77e271af82",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "9afbfa4b63f59b0e": {
       "url": "https://raw.githubusercontent.com/kurobayomi/kurobayomi/main/docs/images/listing/01-welcome.webp",
       "etag": "\"2885ac780928d6cc0fafb4255371fb0ecb17635437c3feac042772c31e2931bf\"",
       "source_sha256": "8def4593c5f690f1107e93320e39a4172f337b0838fa66dd6f94f207e60c9a1c",
-      "avif_sha256": "2d1b16bbff051b09700b1194dc4c1fb3a03540c60bfe135a2055c7f3ac8bac40",
-      "settings_rev": 1
+      "avif_sha256": "628613afea62c7e76693b1df1260aecd88c8ad4e240747e45fef1e7b588b1c37",
+      "settings_rev": 2
     },
     "9bca103357d09034": {
       "url": "https://raw.githubusercontent.com/kurobayomi/kurobayomi/main/docs/images/listing/07-source-titles.webp",
       "etag": "\"2359504237ce2b11fe9c633116825ac7ee9c0357329c48485562e145e8273059\"",
       "source_sha256": "7075b010cddd293c58345309b8ace26261ddb8f004c940114bc3b3b3a8d08103",
-      "avif_sha256": "fc78ce6b4f73baeea1d6c7a36c2d792b3d1cf3951a244a59290e9cedcc00fcc4",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "9c846123c34b8b86": {
       "url": "https://raw.githubusercontent.com/aashiashique/ss/refs/heads/main/warpinator/6.webp",
       "etag": "\"62e9992d2215e44b9f8b1a00e288d2702adf7440f74686b7f1753cc6d8d91067\"",
       "source_sha256": "72b8fdf2e7a478272a40182c714496743f20a5bced0ea35cf3ce3fe4f5cc33f9",
-      "avif_sha256": "6c5ed2be50eef2def511c58454f1b5d529b3daaa28961aef9f483e1fd2a2ba84",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "9cb06f5650b8bbf4": {
       "url": "https://raw.githubusercontent.com/kurobayomi/kurobayomi/main/docs/images/listing/09-details.webp",
       "etag": "\"b03978ceb5943e5851b434879f2350577c471fad8f89a22848dd079c73560e85\"",
       "source_sha256": "93b5f7aaf265f1e8ca1691eb86b57239c5726b5f860f32ca5b4a8c75d82bcf24",
-      "avif_sha256": "8c689ac0ed5b08482b6797865a56fdd52cad38b34bf10da31575529bc9f70ce6",
-      "settings_rev": 1
+      "avif_sha256": "f7b6505395f736541aace23524679495d5fec1bfd0a4c415db39d384f6e08ea7",
+      "settings_rev": 2
     },
     "9d301306df21222c": {
       "url": "https://media.pinslip.app/07-ai-write-daily-report-workflow.webp",
       "etag": "\"5b350cecfd4f93f733e91d47fd419626\"",
       "source_sha256": "f0afe7019a345a8e3e0ee6fb87317e23cad149f9c4a9dd565789a270d20ec587",
-      "avif_sha256": "ab6cc7342a023a2946967f5795d31e8c716abff579f6ba01b0b9e3e4ebd392bc",
-      "settings_rev": 1
+      "avif_sha256": "1ab9054fe1215c7fd88adfc718e7651e93a9fd444a57e98292923f6f2765fd9e",
+      "settings_rev": 2
     },
     "9e655ee46ac78269": {
       "url": "https://raw.githubusercontent.com/Pratyay360/drawx/refs/heads/main/public/image.webp",
       "etag": "\"7575d2914c612280f327e4026184e0619569367b286580fae8bfc1c7fa7a583f\"",
       "source_sha256": "40d406482b43a448b608ac3f2f8c78028815a35794541d57b819ec6243c9a5cc",
-      "avif_sha256": "711937008ef6fcd86f277d146f9e601bc1299af342da7c03f717b672d81c6751",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "a1c298f00cc61004": {
       "url": "https://github.com/Khyretos/3dco-plus/raw/main/images/linux.webp",
       "etag": "\"c2bdc250058f64ae41b6114e21bd0da5b0e34f534a0a80a30898feea1350e681\"",
       "source_sha256": "638da66185a286e45f282c6f1536b1ae00202d351fb573b66e9fd2d42498c172",
-      "avif_sha256": "ce1fa84b79dbee036c7c794429305c5005d0093d5e45c7a39adf03d9626e9430",
-      "settings_rev": 1
+      "avif_sha256": "6f3ce86ada35dca3e1d7e44255860232432a46d47956abc03e5ed34968b908d8",
+      "settings_rev": 2
     },
     "a242136f7eaf3ff8": {
       "url": "https://raw.githubusercontent.com/aashiashique/ss/refs/heads/main/warpinator/2.webp",
       "etag": "\"2cdab7c79b2fb655f89391011c0698b77ee071c920b479faee4c59f299757129\"",
       "source_sha256": "4950fea5b8c0ae5ad81b5e7e32d82144b302e64c406d7fc29900e55eab02a51e",
-      "avif_sha256": "791db595bf202746008052e38d0c3f0d086210c7252df6af5b49b14daa20662d",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "a34548f632c2df9f": {
       "url": "https://openrhema.com/_next/static/media/dashboard-overview.0-rmlmi90dx6p.png",
       "etag": "\"6a861edf-bff40\"",
       "source_sha256": "31eb9211f5c1bf0d6707a0b10369451da6f9837fdea3ef28a0570b21e08b8e9c",
-      "avif_sha256": "99b5b1c72ba1f3d3584373c3940881f9e41e6fd2ea59c3ed3ec240410023cac0",
-      "settings_rev": 1
+      "avif_sha256": "b8d5d760bd6326587fd159036265c67a1ddae922e87c14f99873616dcd3ec9cc",
+      "settings_rev": 2
     },
     "a543dff8aff6f32f": {
       "url": "https://raw.githubusercontent.com/aashiashique/ss/refs/heads/main/xreader/4.webp",
       "etag": "\"becd43aa0815cf23069c82cd914a3d5a1cea246cc3d0c1e955b56156333585f8\"",
       "source_sha256": "38f061c78af86e54425bae72855b85669b4f427db718c328c279d833d2611022",
-      "avif_sha256": "9ced675d6ba1967cf6ff9d25e9ea9e7730042b5a09dfe53ebb78f6d5ed60301c",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "a6372831b75a68a8": {
       "url": "https://raw.githubusercontent.com/morfredus/ant-renamer-qt/main/docs/screenshots/English/classic-ui-dark-files.png",
       "etag": "\"153cedbd2cf5e03fb4a35cbfb8d586d36746ed7d27ecc886202498be6f524740\"",
       "source_sha256": "7f7c218a025105522b6a3801f26f483484d3ba1350597e2ce07f823c78e87517",
-      "avif_sha256": "0b41ddbc5802e8a211addbd857864a74ead2fad4cae33d2ee77afa247686c2ae",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "a8d61921419996fb": {
       "url": "https://raw.githubusercontent.com/intermission88/SedotDeck/main/docs/screenshots/3-search-github.webp",
       "etag": "\"b343845bef0a16e93ab476cb0c8c5574c53dfb7aa4ccbfa64ce35fbb482fcd70\"",
       "source_sha256": "7d32067e074a7dd5dba75b203e555f940c3297c09e79148778236b2b0e04db69",
-      "avif_sha256": "e684995c6d1ac211fec5734acad2d6291d88e25595f5a433e0ae8c03cb34ffd1",
-      "settings_rev": 1
+      "avif_sha256": "2ececc0da4fbfb17c29922e37734c523309022f6c22038df3b6edde20d8325f9",
+      "settings_rev": 2
     },
     "a910a354d5c4a245": {
       "url": "https://raw.githubusercontent.com/basharovV/musicat/main/docs/track-info.webp",
       "etag": "\"62aaaea48ed4894a6ccce8e83aa7894603752147a6a618c187c82970cf0f07ec\"",
       "source_sha256": "46b8e030f03b42bd9dc87e596a8650537f7223bcbe09a120654332ba5d386b8e",
-      "avif_sha256": "e63669b67ab91882ea92b56499d60e2aac2cb93131142147141dce5baff2684e",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "a98225e1986fe5b2": {
       "url": "https://raw.githubusercontent.com/hotlittlewhitedog/BibleMultiTheLife-AppImage/refs/heads/main/screenshots/screen01.webp",
       "etag": "\"3715844fd2711c932c1f6174fb65aceb68d3ae2b3f5deb66d7cff2ac3122d1bf\"",
       "source_sha256": "884cc1b57c668cd5639e2467c0d0420b5a392b7deafb3b98451695f2c99b61c0",
-      "avif_sha256": "c9ca3753a86861373b01ab5648040a8f882e6d3b5f4ca51706fdd7e4c88341c4",
-      "settings_rev": 1
+      "avif_sha256": "8eb9149b22f30f6ba639b3b37df7b249cab4e8d3d4ae3e74c91e55afc05c9041",
+      "settings_rev": 2
     },
     "a9ce8ed2ddbfe8bc": {
       "url": "https://raw.githubusercontent.com/RafaelGoulartB/Heronite/main/assets/screenshots/command-palette.webp",
       "etag": "\"0b80327d5f863e15f2ddecd904f2a813dcd94f4af05ee5ec1d272cc65c242201\"",
       "source_sha256": "4c3b514035bb172b44553844f1365ff43fef01a91033b53b3a6a8aaeb7c77fb9",
-      "avif_sha256": "59371a725b474b4813a15609e6733f092a0c702b50ff9f1a904ec5deb4887648",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "abe9dd7abafe3d08": {
       "url": "https://raw.githubusercontent.com/iongion/container-desktop/main/website-src/static/img/unified/001-Dashboard.png",
       "etag": "\"d635b1a9f9cab7a496c6f165d2ee3e4108050849362bc457144f1b0989b87c28\"",
       "source_sha256": "b789abb006dc5b6b383b4e500fafface20d288b0dd89d646c8a8742bacb2cea2",
-      "avif_sha256": "4643d17203666f1bee3bd4038e2cf6205f294c1785b390f5be7d0db38993f79e",
-      "settings_rev": 1
+      "avif_sha256": "5ca26c4c9befae17a1c8a17437966982b888aa9de366ed2395551aacc928955b",
+      "settings_rev": 2
     },
     "adb32718ed568e2a": {
       "url": "https://raw.githubusercontent.com/mfat/sshpilot/main/screenshots/file-manager.webp",
       "etag": "\"cc8e78c534f6c73f3d6ed26d803f1d1257c92f2ea845c1bb43705eba84df7ecf\"",
       "source_sha256": "f2a1ae3ce6c0b41152b827ff409c3ff53a02525ae1383c34ca454e3bfebdae37",
-      "avif_sha256": "7678ee8b1227d04d7a95885a65fb616bc24d67d81641a7be0e4f168add690f5a",
-      "settings_rev": 1
+      "avif_sha256": "e9cd07c3ba7c74109d8f99ddba54c7bd8465e64f9e9b2c1c9652287182624def",
+      "settings_rev": 2
     },
     "aef60bb4737ee907": {
       "url": "https://raw.githubusercontent.com/RafaelGoulartB/Heronite/main/assets/screenshots/wine-manager-builds.webp",
       "etag": "\"ab3d3862d4f76d01c569fc8ba7085cd17c2a80b1cc96e9fa2d6aede2d1dace98\"",
       "source_sha256": "aee597315a640186f71ce96c47174d407116e1c5e620f7d84f1d74735cb12914",
-      "avif_sha256": "9c337ebceb8fa84f53d9745ff7ce5834a1f2532b6622a8232a4aa3a07444d613",
-      "settings_rev": 1
+      "avif_sha256": "a27f433bb3b191045416cf6e8d147e27bfc971aedcf2b6db5f033d11e37c43f3",
+      "settings_rev": 2
     },
     "b0afb01e72266560": {
       "url": "https://waveflow.app/screenshots/desktop/immersive-lyrics.webp",
       "etag": "\"adbd519a4226b7a683e67f1bcb46af67\"",
       "source_sha256": "fad05e0fefb93f7803ecc6a3f4b3e71e025ca48c97b8537eff04e420f5978b1f",
-      "avif_sha256": "a4128d97df3bb8632a52842901ab37e8b2a9becc6e858e331b8c82e41e7e924e",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "b30031f17aefe7db": {
       "url": "https://raw.githubusercontent.com/jaisurya-dev-art/rigby2d/main/docs/images/scene-editor.jpg",
       "etag": "\"5e9d41e43a0f375b68795c39c17361bd6ae3c13bc97d484f443d5f8b4d0c7019\"",
       "source_sha256": "eb0fed608bd07b1e5147b3681f59b0abf59a48b27ee06860beed358f5cba1a21",
-      "avif_sha256": "66b9670e0f9c87b2fe76345a605f47efe155cb73cc983ec4d63146edc47756d8",
-      "settings_rev": 1
+      "avif_sha256": "70e67d7d23f3f954379917df4f6572f26346a5126d0ce8728902adf413a178f4",
+      "settings_rev": 2
     },
     "b38d5c4f033c04f3": {
       "url": "https://raw.githubusercontent.com/vikdevelop/SaveDesktop/main/data/screenshots/sync_page.png",
       "etag": "\"743d86297f6e992e9eb0d42a3a693604fb77cd628769a7cacff32805f1222af6\"",
       "source_sha256": "93ea2f09c4c4439d4ad8afec817f09e8695bc2c4256ee82c949523f56c139808",
-      "avif_sha256": "82d92fca03e40238c14d9e441ef1223ea4ea9fe18e5eb64f5a7e1a8d642a33f2",
-      "settings_rev": 1
+      "avif_sha256": "bbe0d0128cec375fdf1f65cf6069f80f426b71b4baeed5cde147eca092fdcc91",
+      "settings_rev": 2
     },
     "b4c7c120c8fd5476": {
       "url": "https://raw.githubusercontent.com/intermission88/SedotDeck/main/docs/screenshots/2-browse.webp",
       "etag": "\"7ab079675c3df8da441a5082550f7f05f3a5897af2f69350e1616dcca308e7e2\"",
       "source_sha256": "72b1c4b3e4932ea959e154adc32f1156c01d8e528507ab3add40ae1202e570f3",
-      "avif_sha256": "9faa9949ac5af9f19474a7d46b2af5945b9b0b172052db27ef944736e66f9a4c",
-      "settings_rev": 1
+      "avif_sha256": "96fb35982821390da0a6bc9ed13c04d27a43ccc4283f713237fb842c288e8a07",
+      "settings_rev": 2
     },
     "b794c31378497ec5": {
       "url": "https://aisketch.wanrenhao.me/screenshot-zh.webp",
       "etag": "\"aa93ef58b318a300883700350ac516cb\"",
       "source_sha256": "ca41536ca7081af986e2975a432fc124403783e637b2e39eaec269f12104e64b",
-      "avif_sha256": "98ebc73c41fcbba88340dc322c1980ce1d8422c4d29331eefc3e38de0233621a",
-      "settings_rev": 1
+      "avif_sha256": "d89b69bfc65b5ff11740f57500e5e53f48a99c84016ddc1c9eb19a35cf8a2ef9",
+      "settings_rev": 2
     },
     "b7fc23f770a2dd7e": {
       "url": "https://raw.githubusercontent.com/basharovV/musicat/main/docs/albums.webp",
       "etag": "\"b11544dd0abd9a521802fa851427d9e55fbaa4d63ec20bb80f7fde561c64aaf7\"",
       "source_sha256": "4a216ab99e9c549819548c0d93336fb7708ad3e377bd346e6250196bfbedf84a",
-      "avif_sha256": "d802daf78256b4f5228eb1f28150c8dd8058e175db795f014d13bf643e580911",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "ba45dbda6b2b1ad1": {
       "url": "https://Portable-Linux-Apps.github.io/contribute_ss.webp",
-      "etag": "\"6b0aa5af-21c8\"",
+      "etag": "\"6b0bc3c5-21c8\"",
       "source_sha256": "70d6830add4521908c0253c9e1c7f0556362e48c278b8d4feab0761754b88924",
-      "avif_sha256": "2ba53e6d8e02380cb711cbaaea392fea478b0a7b18106c9f465be4999a6716dd",
-      "settings_rev": 1
+      "avif_sha256": "feda33e1e68eb81ad23d19fb7b6123bc3251950a935fb93d8bd7e52ab2c2545a",
+      "settings_rev": 2
     },
     "ba4758d175726d87": {
       "url": "https://raw.githubusercontent.com/iongion/container-desktop/main/website-src/static/img/unified/003-ContainerActions.png",
       "etag": "\"22a7bd7be1c4ee960db52b07bc3398b7ca8b8382c02baf4c65451b1b67b76a52\"",
       "source_sha256": "e5bc6d6a64a310b418b7b0eef8f55f061126fe1e88f4a3ea28b021cf920feb12",
-      "avif_sha256": "d6a6b67b5332829ec4bb60baa8ef3887df49160826f36b9469aab73ea8f173ab",
-      "settings_rev": 1
+      "avif_sha256": "4aa1cc5a5ea98a9839b208741ff5b5a778a44186f72f01639e66a07a64b70056",
+      "settings_rev": 2
     },
     "ba621b9e8dbd022a": {
       "url": "https://raw.githubusercontent.com/psygreg/linuxtoys/master/src/screenshot-light.webp",
       "etag": "\"4d970838d0a3ef8e0de6eb462cf121829c3d6c1bde6975abc54ff29484949bf7\"",
       "source_sha256": "0334b072822067cc02288227bb80026febdeff92a219cb08feb8c6aca3f6769c",
-      "avif_sha256": "2c0db2938e1aca27fc3f4c390d876263c0fde6c4c6ca1825664a3438721dd1bc",
-      "settings_rev": 1
+      "avif_sha256": "a5b9763c314eaaa0f0c9d12587fafdbc82d114abfd4d8a0e5cf10544aaf760c8",
+      "settings_rev": 2
     },
     "ba700f6b52f12ff1": {
       "url": "https://raw.githubusercontent.com/klNuno/accshift/main/.github/assets/demo-themes.webp",
@@ -795,190 +795,190 @@
       "url": "https://raw.githubusercontent.com/popovpsk/pawse/main/.docs/screenshots/album.webp",
       "etag": "\"08f8a622f73507012912f22ddd5b069760d3962344d5967a3bdf301f63a11804\"",
       "source_sha256": "f4fb73e4a9403d61a08c5308bbc66e13cd7d673e6325cbe53b5507a3cca48616",
-      "avif_sha256": "7b1887ea3b55f2ad4a7fde4d3bac70708e3284b91a97c6a7bf6f068c20511114",
-      "settings_rev": 1
+      "avif_sha256": "fa9c4e045f1a51df78165dc5cfa002af7fb4fffca7a7a49622f4bfa5d44b38c5",
+      "settings_rev": 2
     },
     "bce772c21324828f": {
       "url": "https://waveflow.app/screenshots/desktop/album.webp",
       "etag": "\"ab61f900f2e74d7df9fc9e66ab8eaa91\"",
       "source_sha256": "e56deeb5bfb90366a83713ed4182e2e44ce9fb67d8610951fcb1763ce4703911",
-      "avif_sha256": "bd652b79a95b189e7b8a16afa13991cbb98df9711df3efb5390289652cf51924",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "bf6d1d61f4c01b6f": {
       "url": "https://wekan.fi/wekan-board-views.png",
       "etag": "\"6b09cd5d-38703\"",
       "source_sha256": "bb4199ee6c3fd20262bfb7a77ec0ec251d98f8ce0007636cb96db224e9d8eb44",
-      "avif_sha256": "250fa77f1526f18b794555791a01d8e1cae9fb36ec484518f6d668a42172e3f4",
-      "settings_rev": 1
+      "avif_sha256": "b8e67ad749c61f54c3ee83c4be1b9f09a6e424df8974410e509a4e09fb606708",
+      "settings_rev": 2
     },
     "c11965aa4d9d7d73": {
       "url": "https://media.pinslip.app/01-quick-capture-floating-window.webp",
       "etag": "\"c3a567c2f32cdc404e12e58cea5dd766\"",
       "source_sha256": "cc78f8e9a1b7fc05b06afe518c0f12c56d994970000fa2adc0450196120130fa",
-      "avif_sha256": "b1cf4df355fe601e5a93ba87b26287d44a2e26f02c8976ce986ecd649cccd004",
-      "settings_rev": 1
+      "avif_sha256": "4a8c0895ed903a01818c67847b11bd0b5c39df754a8f2e689a6d38d643edce0f",
+      "settings_rev": 2
     },
     "c4d5580deee1227d": {
       "url": "https://raw.githubusercontent.com/mfat/sshpilot/main/screenshots/main.png",
       "etag": "\"66a459ec7d4ffa5358477134f9727645787557c1ec709942c2508ac31ef15c26\"",
       "source_sha256": "19f5a554e0ec8a825d13aced05e7624b324e70e9a6dbba905d7bf772a87c0e53",
-      "avif_sha256": "1e9c0fffe0f4c0751c0b24ff1cc47a64df11a2b531d846d471f7592e3c0049b9",
-      "settings_rev": 1
+      "avif_sha256": "df742076b90cfc4a4d1ff674df560858266e061b91d0ac811cb75e23d0dd725f",
+      "settings_rev": 2
     },
     "c612d0e51760a136": {
       "url": "https://raw.githubusercontent.com/morfredus/ant-renamer-qt/main/docs/screenshots/English/modern-ui-dark-single-screen-columns.png",
       "etag": "\"4b2e9e7163f2b8e7278207b54f37b1f4702af18a6ef823a6fa08283aeb3f8109\"",
       "source_sha256": "e4d70d65f24aab253b433746100363bdfc72c991c797f0751e6550f41796fee0",
-      "avif_sha256": "bb592238d28a2d6f94ae28d30f54837a527a41a856b645b6e07c88ecaaae3771",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "c6a14c77355ce139": {
       "url": "https://raw.githubusercontent.com/iongion/container-desktop/main/website-src/static/img/podman/Pods.png",
       "etag": "\"ef08b1fa3b49158c35e14865d16a57e1651c7b5e2366a1dadb967bc025bcd520\"",
       "source_sha256": "e8c7efd62a1f25f6309eaa6f4d2794861d02ac29880070b071455532e4bc8ce4",
-      "avif_sha256": "7a68f92b9d837115954a2851f779042f5936e4af26072753220650417ab2d61f",
-      "settings_rev": 1
+      "avif_sha256": "e504fdd69a4ef36a1c6b4d2c71ae42e37917a9cceb5f7ba8db03f9d133253e4d",
+      "settings_rev": 2
     },
     "c8a048c0b6c8cb5b": {
       "url": "https://raw.githubusercontent.com/vikdevelop/SaveDesktop/main/data/screenshots/import_page.png",
       "etag": "\"ae6e7ec460b9021c5d4e95d72bd7060ef67699709744ee01f2bfb5ec8014a70b\"",
       "source_sha256": "4f1994a0beacc3bd0f15e2003601b11bc0b9b1615823290457b2070e700a88df",
-      "avif_sha256": "81887707be2777414257e5319ebe0b8609f5017b796e0ff9c7941fdccb03d76d",
-      "settings_rev": 1
+      "avif_sha256": "d17bb5c83b5ffb778dcd04dc694585225c8206f75ff29b4e271d985f4ab27f74",
+      "settings_rev": 2
     },
     "c9ac4f25dca95235": {
       "url": "https://raw.githubusercontent.com/Pratyay360/drawx/refs/heads/main/public/image1.webp",
       "etag": "\"35edc4615cbd3f61f3a737031e95c61a706e5ce4fd353033671faf7546656fdb\"",
       "source_sha256": "cf5e10cd167a813126bf1e09ee8d79e3b8b9503357970411e2f7cc73c73233b2",
-      "avif_sha256": "200f9a5fe254961ac67e3ee3c49f33cace3e20f510ee286c4bf17b62f3e7b115",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "cf68496ea3822103": {
       "url": "https://raw.githubusercontent.com/deta/surf/main/docs/assets/another-split.webp",
       "etag": "\"c89b48af5707d02901193fc8186bb852ebad59390aa9fcee618428359ce005fa\"",
       "source_sha256": "85d98069a54c71fc422f7a911a161da31e0749a14b5829be754b5f94fe9b6c83",
-      "avif_sha256": "5fc677fa50d59128938de90de5c82428e5e38c957773da0a1d98f233711e0971",
-      "settings_rev": 1
+      "avif_sha256": "6c346f635c5c7cd32d2ae765253e3cfc263218294571138f65e27e4115ebe7bb",
+      "settings_rev": 2
     },
     "d0b611dc06c90975": {
       "url": "https://raw.githubusercontent.com/iongion/container-desktop/main/website-src/static/img/docker/ConnectionManager.png",
       "etag": "\"8148a34beaf77d0f0cc2c0b99bbab9eb9a042990d214527cb33f11addfc59f80\"",
       "source_sha256": "6e41f0e818fd1507d928cd7da9b652ff4c84d296577e25e0f2c104c78692e8fd",
-      "avif_sha256": "5a8e398536d6d6815f1df189439b04830390306512917ba4959348c2c68f2153",
-      "settings_rev": 1
+      "avif_sha256": "517d7ef06d3406afc1475ae95de4923b14ca799aaa7ef4ef99a2dd0e1fa644ff",
+      "settings_rev": 2
     },
     "d134e971e3df382b": {
       "url": "https://raw.githubusercontent.com/aashiashique/ss/refs/heads/main/imsprog/1.webp",
       "etag": "\"dc2a0133ccd62d72b95a6a41ea59ff1c60647691853d61222491fa189629ccdd\"",
       "source_sha256": "5fd9d2032d186c4b1102622a308c3ffc4e8b2f9f5b8f541d3e8166e9756fc799",
-      "avif_sha256": "37422f1f94cb2f5c250b24a87a19ce81d4a74162917ff1f7fc188248e6b08cad",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "d1ba2ebe31f412c0": {
       "url": "https://raw.githubusercontent.com/Ferase/SwampSwap/refs/heads/master/images/SwampSwap_Window_Screenshot_03.webp",
       "etag": "\"315aeeebb69c3b211eac6d549d1d6372f7dbdb98fa663482ccbb20743c7d732d\"",
       "source_sha256": "696f4248fc915e3f4dd5c30855d0a2362175117ca2d4140bb6e67b55315bc803",
-      "avif_sha256": "c48753dbb38513c5db1da77807bd520ac320dbdb9b4eec5b18314cf4487686ae",
-      "settings_rev": 1
+      "avif_sha256": "208b6e9bd8acd8bcc4cc6e8851a8d3efb87344acc78244c1fe8c4f0c72752727",
+      "settings_rev": 2
     },
     "d3a132c4dcabe195": {
       "url": "https://misterdownloadmanager.com/assets/screens/main-dark.webp",
-      "etag": "\"6b0ab1cc-59de\"",
+      "etag": "\"6b0c2acd-59de\"",
       "source_sha256": "b5fa7abe00658abf070e6b1d6d0adf691c266c507ab02e1063629a30fa35c930",
-      "avif_sha256": "b4376badde9d09b8b8e19167c344c7f47ddf565efbedd2d012f7af6e22444661",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "d5a4546141207093": {
       "url": "https://raw.githubusercontent.com/morfredus/ant-renamer-qt/main/docs/screenshots/English/options-dark.png",
       "etag": "\"b262ee1443005a2762d3fc6cea68dcc0052ea9c7e56821c9333d3d47aa8f3f2b\"",
       "source_sha256": "dbe6a17a5df94371129755c9e9f69ebbadb60ae6f84f6652ac0fcd7fdf429df2",
-      "avif_sha256": "9968149d95c30236f6f2af9dff2ce240563714fd9d98cb326ceeea8d9fdf8159",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "d5d9cf524da83803": {
       "url": "https://user-images.githubusercontent.com/598882/144294862-f6684334-ccf4-4e5e-85f8-1d66210a0fff.png",
       "etag": "\"9c0920363d75f846394a76c6c872adff\"",
       "source_sha256": "6d46f147ee4d279ace36b89cec6c9340fa496f96d30c9a6684b44dd549a22e47",
-      "avif_sha256": "910048ab1b0424052a5d5544ce23028c51ce74fdc8252eaf016ef1a17665a2d5",
-      "settings_rev": 1
+      "avif_sha256": "c4bdfd839420dec21d5f280c42b491999c8103bbf6eb7378cca5aa2d524e288e",
+      "settings_rev": 2
     },
     "d8000211fec20b53": {
       "url": "https://raw.githubusercontent.com/CubicLauncherDevs/CubicLauncher/develop/.github/screenshots/descargar-versiones.png",
       "etag": "\"b5bcbf3963b9e89e8d6efdfb7ac21ec2052ec0572011a659536599c8505ac3b9\"",
       "source_sha256": "daa9f54000fb306162f8b91d5f4d294b28384c51b85004518c51c12f4ff0d362",
-      "avif_sha256": "d0f704f3b28f6e09139a9d151c7e2e31a52c2446aad9a0451ed6dec836e2718e",
-      "settings_rev": 1
+      "avif_sha256": "30d977b2978845e159e5d4b7a8b0281556989164ef34f6df8b28408502308d46",
+      "settings_rev": 2
     },
     "d86660c6e10f1591": {
       "url": "https://raw.githubusercontent.com/morfredus/ant-renamer-qt/main/docs/screenshots/English/modern-ui-light-tabs-actions.png",
       "etag": "\"229e01e1b4287f3ed1e76f070712420e06ff6261574a4e61d3de05542ecbbb92\"",
       "source_sha256": "d294ccf6109a58c96ea551717888f6481d82ced2f47065b5f79ef19e5433ff02",
-      "avif_sha256": "c1bf9a058d2d7abcfd79c2ec98a929e316b14ea2f7fa59495c85ff0583da62e1",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "d9e257a0124bb003": {
       "url": "https://raw.githubusercontent.com/hotlittlewhitedog/BibleMultiTheLife-AppImage/refs/heads/main/screenshots/lin04.webp",
       "etag": "\"5f0aa2235ee9055234d1fc9b6ad1595278c643543571d754d996b20eac6db976\"",
       "source_sha256": "419a901b47eaf653bea67de36f492cf3037171763489cfc26d3f746b7892e0d6",
-      "avif_sha256": "b5b1bd15132774e50b1922a3a43cff3ad35072d9db2ad71a39326dd1c8a63c58",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "deb30daa85d19bb5": {
       "url": "https://raw.githubusercontent.com/CubicLauncherDevs/CubicLauncher/develop/.github/screenshots/inicio.png",
       "etag": "\"20d6d1eb39cbf2806c0d29a991274d6b5652c6fdfafff431f695b2152f612496\"",
       "source_sha256": "21043060e053f4e9ede14c0bb307e811f838d4771c87feca4f4ebada0379c4c1",
-      "avif_sha256": "4055b9ca2430dd97edd401803c71907204cea3a7d00861d0ea054df3fd825289",
-      "settings_rev": 1
+      "avif_sha256": "8d31f94f198b628040fbd12842f68f336f407cf55b3a8472560c9b71c446872e",
+      "settings_rev": 2
     },
     "df89e8540697f86b": {
       "url": "https://raw.githubusercontent.com/aashiashique/ss/refs/heads/main/flashrom/1.webp",
       "etag": "\"792d9302d145222ebdaec2f1860654f00782e023317fe0e01a20236231f1e812\"",
       "source_sha256": "6b9619d7aaaf5e0478ab74674f6645422bf8b5026bd930318f5e1cf009ece2cf",
-      "avif_sha256": "0aa4ef963da0f1652b0e5250b45fe5c6655080141671841572d99fe395b69a6f",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "e3a5ada83720eb80": {
       "url": "https://raw.githubusercontent.com/aashiashique/ss/refs/heads/main/xreader/2.webp",
       "etag": "\"8e04417a521c6455df68d7a987678d3c0eb798edf0f0ce6cb7520714e994d2bc\"",
       "source_sha256": "a574c067c001701d35bdbf234fcccf6a3e44b937e6bb5c727bd62607216e621f",
-      "avif_sha256": "ea6f42c30bcb4e3a90941beda17d3233d50719e842b0da85bc5bc6b7b8511b1c",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "e63483920a7f6426": {
       "url": "https://raw.githubusercontent.com/CubicLauncherDevs/CubicLauncher/develop/.github/screenshots/perfil-cuentas.png",
       "etag": "\"b7f1912320f411ac77d1f096ec41c49c364bd56535fb69768661ed5d547b8318\"",
       "source_sha256": "3efbce1461f011278b2b5bd7dab9b53c411c7ede621a6340c91cd67eaad289c3",
-      "avif_sha256": "26ab954791bc98333215f61ebdeaf9e15282b3ad5ff6d0dd88778af59cb2548d",
-      "settings_rev": 1
+      "avif_sha256": "2e9bda74a610b0eac66cc63ff15f49b2df8da6d67ce6cb31d64342623d40c270",
+      "settings_rev": 2
     },
     "e65faf0d19edcbf0": {
       "url": "https://eyecansee.montinaro.info/img/viewer.webp",
-      "etag": "\"6b0ab3d1-52d4\"",
+      "etag": "\"6b0b4e98-52d4\"",
       "source_sha256": "33ffde6774be000f0f5ddc0ef72575a60fe044be95b535ead6868759ba450cb3",
-      "avif_sha256": "3fd6f25939804d436ff8e7f87c5c257fa3f7691d0e8d868a68c4c713b9f2144f",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "e69db224e3b237a0": {
       "url": "https://waveflow.app/screenshots/desktop/skins-liquid.webp",
       "etag": "\"b4436a7c677b678d0facfeaae2533bc4\"",
       "source_sha256": "ec5c0e919ed83ba4ffbd3fabdc3d4d1bda62d6f9e1a96eddc376291cc295cf6c",
-      "avif_sha256": "cc5423cdc2e6cbe8209dd21ec8c6ed25645591b53edf60f7f09c54ad7ce8a5eb",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "e82711cc9a63bc24": {
       "url": "https://raw.githubusercontent.com/aashiashique/ss/refs/heads/main/flashrom/4.webp",
       "etag": "\"be375640fc07e2a572cfdb6a49b8609c4f7685b0f827320b074b738e4baf0b29\"",
       "source_sha256": "babf1c1fa70654fc8eb7d48c82a4727e1a8bddd83e4592d5bcc3cee1963ae95a",
-      "avif_sha256": "86bc0c5c0283449a3ff0757a75e0bb5e5b17be97e1aa226403d75318f1b73e33",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "e827a0cf44789f10": {
       "url": "https://raw.githubusercontent.com/jaisurya-dev-art/rigby2d/main/docs/images/autorig-result.jpg",
       "etag": "\"530f8f434d4632f5000ddc5626b8e1168a863de5e0b8c9987cf6c6ea2781fdb7\"",
       "source_sha256": "5a6b5560a1d19dc4bb2517aa2d563643b32933f1f603a8c66a6a08706f75b486",
-      "avif_sha256": "f496874e76788664cc8e603fc9cf82f4ffa52255ed0fe5580b5799fd58c122bd",
-      "settings_rev": 1
+      "avif_sha256": "eb3d23ef491679b1bf0beee1706d5332f1868a863460854115ae63c657c4c62d",
+      "settings_rev": 2
     },
     "e991dafc79887f13": {
       "url": "https://raw.githubusercontent.com/iongion/container-desktop/main/website-src/static/img/unified/AIAssistant.png",
@@ -991,71 +991,78 @@
       "url": "https://github.com/Onion99/Agro/raw/main/docs/screenshot/desktop_chat.webp",
       "etag": "\"6148ae43c84efc5545596994e2d2aecff9abcfe7d2fbe9c0f45740c06e0a26df\"",
       "source_sha256": "4fb90e46bf23522bd19d91c12e31ad2c13e050f681043193b8470d21871c4841",
-      "avif_sha256": "ebadf1dc1017aab20d213dd653c0f9b324014e75e544a03f5ea635a84812a484",
-      "settings_rev": 1
+      "avif_sha256": "1821bba917e6ae57fc1e572af117935facf246f02096de9f5065dc581c5657f6",
+      "settings_rev": 2
     },
     "edc90146d491e0bc": {
       "url": "https://raw.githubusercontent.com/aashiashique/ss/refs/heads/main/xreader/1.webp",
       "etag": "\"13dbd6c5a4a0f307857faa39b32242b067ee7efe005985aeed1a3c4878f29232\"",
       "source_sha256": "51a3492c92e62a118749b47757921fd7bf2d03e2192480d1649a898b375fcd44",
-      "avif_sha256": "32c4177a28a57de4531ba13826563ff9c81513cc5dc0973e5dab033fc80fa525",
-      "settings_rev": 1
+      "avif_sha256": "0668840c7dca28d2a1de41d382854e725306d5962a91be75e68993f048020620",
+      "settings_rev": 2
     },
     "eea1f28a9e717c56": {
       "url": "https://raw.githubusercontent.com/anefzaoui/misterdownloadmanager/main/docs/images/add-torrent.webp",
       "etag": "\"92e3e7e34a3496c82292c14d1b09d2d4fe0989861d5bd8509c32a924e5f4dfed\"",
       "source_sha256": "a58e0cba1fce9003767a9da67d942c93dec0da1127a12417be25bd98359e1255",
-      "avif_sha256": "77cfdfef43c487b865f0e4b73c74cedc6746298d3cf399145b124823eb06d906",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "ef6958eacc524e08": {
       "url": "https://bibletime.info/screenshots/BibleTime-Search-Screen.png",
       "etag": "\"699def8a-38b7b\"",
       "source_sha256": "38170fb10e8664a739aab533445b156209322da1517a64a5e58b74aab86387c0",
-      "avif_sha256": "83e2b390ae299bf43ec6c13dfb06ef24bc1a0382d83fa20a64464a0c978e9e47",
-      "settings_rev": 1
+      "avif_sha256": "d925e2372e4c968b1348d3664a2e23fdd730bb12be13c599e3e79388e3dfeeeb",
+      "settings_rev": 2
     },
     "f1f2bdd9b5094632": {
       "url": "https://raw.githubusercontent.com/RafaelGoulartB/Heronite/main/assets/screenshots/console-home.webp",
       "etag": "\"6e5a2ee00b98e7bbcf4f4fbaf6324901f3cee3ad176552f104f588823f6ed4c3\"",
       "source_sha256": "4a0757a4e3766987e84ffc68cbfbc240deaf5fec0c948417d0554d2e766e8d38",
-      "avif_sha256": "81c96f001fd941a20e964de2707eca90e43cc2c8f152b2b3ec42281e5b7d28dd",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "f274a5b47c71d1fe": {
       "url": "https://pelicanux.github.io/pg/peligames/assets/library.jpg",
       "etag": "\"6af6b3d5-259f6\"",
       "source_sha256": "93f74355155e95ea8e61ea8736e942d3d0443d94e7fc75c815ccddf2b4d3c8b2",
-      "avif_sha256": "c206806d395782b3c56708c51a29bb230f24b259d9a0178c1d8c7827e72fc6bd",
-      "settings_rev": 1
+      "avif_sha256": "2e5c14daa729fdaee28309d990c6e47ecb0ee201dbc0b9f9247b8dbfc5e87f31",
+      "settings_rev": 2
     },
     "f6be54a7c8adffd0": {
       "url": "https://raw.githubusercontent.com/RafaelGoulartB/Heronite/main/assets/screenshots/collection.webp",
       "etag": "\"237638bb8923dba9ea9cd32f9ba7709d92793c74723e92a70fbe606e7be2f77a\"",
       "source_sha256": "9a68334ee0014437bf75f204dd80d2e07d20465a70ca12cbe8957991e0cc726e",
-      "avif_sha256": "1fb36d75422bb261dde18d3b3da86681baf3753f4ed6380a91a97083cfee7021",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
+    },
+    "f6c65b331edecba9": {
+      "url": "https://raw.githubusercontent.com/Rykode/GodotHub/main/assets/projects-view.png",
+      "etag": "\"b806dd88791690c47ebaff874d1ca9cfc648c8f3e37639378e8372a01dd01908\"",
+      "source_sha256": "0d5fc2c45244c40889410150667c9f0032b38b5e9840400c113f28f83cfcf64d",
+      "avif_sha256": "3394a6c6787ffdc416be86b6bced53f93edd7bfab0b1556d8df02f19a82b995c",
+      "settings_rev": 2
     },
     "fc3fe1635eec8824": {
       "url": "https://raw.githubusercontent.com/aashiashique/ss/refs/heads/main/imsprog/4.webp",
       "etag": "\"96ac56bbee21bab326914482348a86b7d951bb8271a5bed5c95765323569c542\"",
       "source_sha256": "c613004517039d5e99fa84dbcd7dd64b3447b66c857860299515e4978ec98aa5",
-      "avif_sha256": "55cdd9b07f56bfea4c0af83836494168b38f0fe28e9696c34911cde23fbc3373",
-      "settings_rev": 1
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
     },
     "fd98dcc9b1ddf83c": {
       "url": "https://raw.githubusercontent.com/jaisurya-dev-art/rigby2d/main/docs/screenshot.jpg",
       "etag": "\"e8b208993678365d5e4994761bd0ea5784fb9d95a226bd49dab2e5d966b26bb5\"",
       "source_sha256": "da6c7606798e4010fe7209bb1131614d418591c48754c4ac84e0c441679c8761",
-      "avif_sha256": "d1d066b53b94f1c257a755870f6d55d779edc8327e3cbb27bccc48728f7756a6",
-      "settings_rev": 1
+      "avif_sha256": "1b059299565506351c500363282645a3948366c59615d6ea8b441868b4c55d86",
+      "settings_rev": 2
     },
     "fe6fac4035a418e9": {
       "url": "https://raw.githubusercontent.com/popovpsk/pawse/main/.docs/screenshots/artists.webp",
       "etag": "\"50b9b97db7c01fe3957ed513164f49ca2bb5061e81bf0617b76151740d2774e5\"",
       "source_sha256": "5fd25be897f32ecbbb69c6baec85af476774b44aa7d2b8ae5c97622a0e25e975",
-      "avif_sha256": "80c68aa4fcfee5f30fc2ac53f98f3c4761101b297b4115f9e6c983ef0fb94501",
-      "settings_rev": 1
+      "avif_sha256": "4331893b9b0d05f26aef94f3419408a71fa0917804d1158d86dfed196540b6e8",
+      "settings_rev": 2
     }
   }
 }
