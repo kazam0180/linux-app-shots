@@ -84,6 +84,13 @@
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
     },
+    "1407f7376378b4d3": {
+      "url": "https://raw.githubusercontent.com/WallpaperEngineLover/we_manager/master/docs/screenshots/library.webp",
+      "etag": "\"bd716bd8d4e5a00162dcd3f4c47fb17fb1ee2adb962b735138c917c1b2b71719\"",
+      "source_sha256": "a0bde6baa2305bcefae06ce2b50cae6d08d8e5d330b81d284a94ef6c139e6983",
+      "avif_sha256": "06465e7e71ffb13830d816d10479e06e4f7737d2cf76e779374c50df4cc44e91",
+      "settings_rev": 2
+    },
     "15d9d1daa84c183b": {
       "url": "https://raw.githubusercontent.com/petertzy/markdown-reader/refs/heads/main/docs/markdown-reader.webp",
       "etag": "\"a7767f9dfe3fa2b8cd9bf79700da546cd9fb4c25ad9008cf54c4f11de5f6b2f5\"",
@@ -98,11 +105,11 @@
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
     },
-    "17bb3e3995e47887": {
-      "url": "https://raw.githubusercontent.com/melo-foundation/melo/main/.github/screenshots/row.webp",
-      "etag": "\"f83c3e1721529a8125ce0884ee0aeee49b8fefaf2f5e710fa0c5408cde060c68\"",
-      "source_sha256": "f424b50613bc74c15cb441af2eeec891f536ba4a096edb9655002ad4bd8b17cb",
-      "avif_sha256": "aed037b8ba130bf1f373bc41d39ad3a9574482cd4f75ca502c0f1a5f033ff4a4",
+    "1794a4f44106be04": {
+      "url": "https://raw.githubusercontent.com/WallpaperEngineLover/we_manager/master/docs/screenshots/editor.webp",
+      "etag": "\"7586566f79ce4aefd6053e10daa4c860ccd2b875934f9852dcc1c43dc3f8b7bb\"",
+      "source_sha256": "ad1cbe9744b44586a7ccea1f0001b1d88244ec6643ae928b6f5d4fec63dabe04",
+      "avif_sha256": "04e2aa3082802d098bdde49a91c01381d2183ee72390cd57914deeb83bdc5aa7",
       "settings_rev": 2
     },
     "1881a13a7b634a83": {
@@ -210,6 +217,13 @@
       "avif_sha256": "e6ac5eaeb3d18be67ee5c602e09e13f50ce2c01ac9e8098fa041681b7280b21a",
       "settings_rev": 2
     },
+    "36569f68f0196249": {
+      "url": "https://raw.githubusercontent.com/WallpaperEngineLover/we_manager/master/docs/screenshots/desktop.webp",
+      "etag": "\"c93a49feb66ca57e6ea969eb14c8c9c61c431d02f469101221691ff81edcbe03\"",
+      "source_sha256": "4038b36c34c2377bd9110d8efeb44a3b08d84f69b5874626950c1d01166e96a6",
+      "avif_sha256": "16f6452097c86cbb425bef3017dca3c438ae318be8a241c4c3021e3eeb4c9b74",
+      "settings_rev": 2
+    },
     "3786de4195594541": {
       "url": "https://raw.githubusercontent.com/popovpsk/pawse/main/.docs/screenshots/remote-desktop.webp",
       "etag": "\"7b26ddfe7bf3fbd6921d56f6356aa13491c3e1ab7bb03c4d63c8790bf1169900\"",
@@ -240,7 +254,7 @@
     },
     "400ba9c851e08e42": {
       "url": "https://misterdownloadmanager.com/assets/screens/progress-dark.webp",
-      "etag": "\"6b0d4665-26d8\"",
+      "etag": "\"6b10bb48-26d8\"",
       "source_sha256": "8e0eef7f993ec429fac9d09b4ba5316b526608c165239bed9df934d5f056f914",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
@@ -271,6 +285,13 @@
       "etag": "\"6af6b3d5-2009c\"",
       "source_sha256": "001f0f31495b6f25ea71ab397bc8614a8c9f86dacb389a1b2b62b9aa3dea635c",
       "avif_sha256": "d7282d670b5f16d6b4a9ef4a47851e86ab354028b7b374af0dfb0416f756ec95",
+      "settings_rev": 2
+    },
+    "46bac87ebc6f1cde": {
+      "url": "https://raw.githubusercontent.com/WallpaperEngineLover/we_manager/master/docs/screenshots/playlists.webp",
+      "etag": "\"d4cab8399b3c15b984b554f271f4e6403475d8252f7c30dcfe2f0d1773fd8153\"",
+      "source_sha256": "fc46e0de2de44c66c53f78019e2dc65717cbd6ef091a67043d389200a6068982",
+      "avif_sha256": "d4be1a6a049461af96851c3aa5336b04d7974ce3ecded84522e528df6108a3c4",
       "settings_rev": 2
     },
     "48668a4ebd0d85f7": {
@@ -408,9 +429,9 @@
     },
     "654f6e7827998315": {
       "url": "https://raw.githubusercontent.com/OpenTubeX/opentubex.github.io/master/src/assets/screenshots/opentubex-3-dark.webp",
-      "etag": "\"cbc44c94e5605fecce244635755afa99120eca04d92da41d5a46431b78c73489\"",
-      "source_sha256": "5d674c4828124160aaa9a2126df90efcc7f25c660bcb3179f87630f07dfba5ec",
-      "avif_sha256": "395e5d26e294e01b2bac4066f58b47f4168473470fb1a7a572182dc4c148b415",
+      "etag": "\"b54e30374a0449defa22070749fc6c50e05832be2e55752b1768a9e6d55898d2\"",
+      "source_sha256": "eaeb8899b9427295a4405d71a5813bceaac6efa9eb50bf9c164c06e69b08fd05",
+      "avif_sha256": "e45a8c37a3fa785f3330d53554ddb1f110214920f13675917517485c020f47a1",
       "settings_rev": 2
     },
     "66737b00e88a389e": {
@@ -418,6 +439,13 @@
       "etag": "\"6af6b3d5-12792\"",
       "source_sha256": "92168350c6dd0f99b9f554fb1e56dad838754eef281b090a66c3ae3280a7bc27",
       "avif_sha256": "ce721e0b4d80bba45363d3a058907acd9b60f342956bca28c88379ce24752efd",
+      "settings_rev": 2
+    },
+    "668c55a5bb793e39": {
+      "url": "https://raw.githubusercontent.com/WallpaperEngineLover/we_manager/master/docs/screenshots/details.webp",
+      "etag": "\"efb83ec0ada98e0a4a2c35848ea20f5f110b42f31dfdbb0e355fba2a4dfd0fee\"",
+      "source_sha256": "0de244d4b768f7aece6bf4b65bdeeb4b60c3e150cd787bfe4a63fd51cf69d988",
+      "avif_sha256": "cbbdd9b7cc054edd10707de43610df360c3f07c4d18012a247fe8444b0126528",
       "settings_rev": 2
     },
     "69dc16702e0e5766": {
@@ -520,9 +548,9 @@
     },
     "86480f0367ca26fa": {
       "url": "https://raw.githubusercontent.com/OpenTubeX/opentubex.github.io/master/src/assets/screenshots/opentubex-2-dark.webp",
-      "etag": "\"11523e1121eea76a76ed2ba8b3ea123bdd98ff6de3cf82c95edff5ffc4c410ad\"",
-      "source_sha256": "afe684bb1abec5ab40e7f1601473d33a3ed9da0de8c7729a496d24e8426b3bcd",
-      "avif_sha256": "06c362c6c87d5fa24a32a62c2e4a1b6216a94378888ebf4dd05439ae47293223",
+      "etag": "\"5653031aabaf5bec0ee0745f544dc79984f1bf0ecf6fb553f84d951419383274\"",
+      "source_sha256": "e3f7666145c08e1263ea58b09b18a12a8a2315816ddf8749a57147d29221d427",
+      "avif_sha256": "316429099b1569a238b7c67dfaa0c620d8ac011325fe0090533b2adb1acd8f09",
       "settings_rev": 2
     },
     "86d3ceeafedfce7d": {
@@ -569,9 +597,9 @@
     },
     "98bdbba95a8d739f": {
       "url": "https://raw.githubusercontent.com/OpenTubeX/opentubex.github.io/master/src/assets/screenshots/opentubex-1-dark.webp",
-      "etag": "\"6d6502aed9f80aac9a9855b5e14f0e1e062917e9b9b2d294d4cb3d0192a7da67\"",
-      "source_sha256": "e797496ec6fab40d461af58dfaf656ade6589321f77327c1f8b4c0c85069bdbc",
-      "avif_sha256": "f9913f2f81c5ff0d1fe36de5940023d19adbcf61da66876bb7c7bf638e8c3237",
+      "etag": "\"c95af0362187257033bf8dd584f02728e2a7b081a431101f9c993145500c38fe\"",
+      "source_sha256": "ed57df8c32613bce11c0f2ebc52e0769a3abf0a671e57fe3b887fdf865ae4e6e",
+      "avif_sha256": "abf848a66bdcc5421726a8ca57ffb1123b11641d6721ac9244152dcb543712fc",
       "settings_rev": 2
     },
     "98bf663a343c6eb6": {
@@ -730,9 +758,9 @@
     },
     "b30031f17aefe7db": {
       "url": "https://raw.githubusercontent.com/jaisurya-dev-art/rigby2d/main/docs/images/scene-editor.jpg",
-      "etag": "\"5e9d41e43a0f375b68795c39c17361bd6ae3c13bc97d484f443d5f8b4d0c7019\"",
-      "source_sha256": "eb0fed608bd07b1e5147b3681f59b0abf59a48b27ee06860beed358f5cba1a21",
-      "avif_sha256": "70e67d7d23f3f954379917df4f6572f26346a5126d0ce8728902adf413a178f4",
+      "etag": "\"24cd4e5bcf5d4d7ef35ba70741da726bb5a5f2f98f3bfcddab0e2e7921ee8808\"",
+      "source_sha256": "90c74abca4deca4ffac947465f3120d87c222698a60df190ab42248f35195cfa",
+      "avif_sha256": "b503000cc2603c9cd60fc7920bbcd9b56d98bedc1baaa2bc50c639e9d698d6a0",
       "settings_rev": 2
     },
     "b38d5c4f033c04f3": {
@@ -800,7 +828,7 @@
     },
     "bf6d1d61f4c01b6f": {
       "url": "https://wekan.fi/wekan-board-views.png",
-      "etag": "\"6b0ca88d-38703\"",
+      "etag": "\"6b106fb4-38703\"",
       "source_sha256": "bb4199ee6c3fd20262bfb7a77ec0ec251d98f8ce0007636cb96db224e9d8eb44",
       "avif_sha256": "b8e67ad749c61f54c3ee83c4be1b9f09a6e424df8974410e509a4e09fb606708",
       "settings_rev": 2
@@ -817,6 +845,13 @@
       "etag": "\"66a459ec7d4ffa5358477134f9727645787557c1ec709942c2508ac31ef15c26\"",
       "source_sha256": "19f5a554e0ec8a825d13aced05e7624b324e70e9a6dbba905d7bf772a87c0e53",
       "avif_sha256": "df742076b90cfc4a4d1ff674df560858266e061b91d0ac811cb75e23d0dd725f",
+      "settings_rev": 2
+    },
+    "c5bbf4d66221be9d": {
+      "url": "https://raw.githubusercontent.com/melo-foundation/melo/main/.github/screenshots/row.png",
+      "etag": "\"5f62912d15e74d831b9bb0f2da2e574f53b945e940d8ea181aa401b67eb38d1d\"",
+      "source_sha256": "2cbce9d78070ca82cbfc93b0d81ce352d0aefda1af758f44b94e37064fd5abc7",
+      "avif_sha256": "3f853f9ce96a0d0273bb3027f8f897f4061125e9229860b661978233a1de517e",
       "settings_rev": 2
     },
     "c612d0e51760a136": {
@@ -877,7 +912,7 @@
     },
     "d3a132c4dcabe195": {
       "url": "https://misterdownloadmanager.com/assets/screens/main-dark.webp",
-      "etag": "\"6b0d4665-59de\"",
+      "etag": "\"6b10bb49-59de\"",
       "source_sha256": "b5fa7abe00658abf070e6b1d6d0adf691c266c507ab02e1063629a30fa35c930",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
@@ -931,6 +966,13 @@
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
     },
+    "e03c5083223516a8": {
+      "url": "https://raw.githubusercontent.com/melo-foundation/melo/main/.github/screenshots/now-playing.png",
+      "etag": "\"24394e4fd47d2c6c573bf41449848d0e3099d1a5dde8302f15f68a753c721ef9\"",
+      "source_sha256": "37d0da88abdcb668153dca44801ed3662294c20389a32b6d24827bd5b019b4a0",
+      "avif_sha256": "a512440a1b3b71a425f910b005d624692a42768f348954bc9094f4553a34da89",
+      "settings_rev": 2
+    },
     "e3a5ada83720eb80": {
       "url": "https://raw.githubusercontent.com/aashiashique/ss/refs/heads/main/xreader/2.webp",
       "etag": "\"8e04417a521c6455df68d7a987678d3c0eb798edf0f0ce6cb7520714e994d2bc\"",
@@ -968,9 +1010,9 @@
     },
     "e827a0cf44789f10": {
       "url": "https://raw.githubusercontent.com/jaisurya-dev-art/rigby2d/main/docs/images/autorig-result.jpg",
-      "etag": "\"530f8f434d4632f5000ddc5626b8e1168a863de5e0b8c9987cf6c6ea2781fdb7\"",
-      "source_sha256": "5a6b5560a1d19dc4bb2517aa2d563643b32933f1f603a8c66a6a08706f75b486",
-      "avif_sha256": "eb3d23ef491679b1bf0beee1706d5332f1868a863460854115ae63c657c4c62d",
+      "etag": "\"fd69ae9ad88224da2b35be08a3e30ceca3d1c283fe728d6a1837fb6bc1b88984\"",
+      "source_sha256": "8cd659e41df61192dda2ad887848e7a5dd18c7aee85d5b0ceb067082bc78e09f",
+      "avif_sha256": "bbb9dad7401fbe7b788e621b9bc45ccf1acfc4b49724a4dd7fb1f9f4f50848cb",
       "settings_rev": 2
     },
     "ec1e199ed6999070": {
