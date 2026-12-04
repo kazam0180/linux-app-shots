@@ -254,7 +254,7 @@
     },
     "400ba9c851e08e42": {
       "url": "https://misterdownloadmanager.com/assets/screens/progress-dark.webp",
-      "etag": "\"6b10bb48-26d8\"",
+      "etag": "\"6b122a1e-26d8\"",
       "source_sha256": "8e0eef7f993ec429fac9d09b4ba5316b526608c165239bed9df934d5f056f914",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
@@ -429,9 +429,9 @@
     },
     "654f6e7827998315": {
       "url": "https://raw.githubusercontent.com/OpenTubeX/opentubex.github.io/master/src/assets/screenshots/opentubex-3-dark.webp",
-      "etag": "\"b54e30374a0449defa22070749fc6c50e05832be2e55752b1768a9e6d55898d2\"",
-      "source_sha256": "eaeb8899b9427295a4405d71a5813bceaac6efa9eb50bf9c164c06e69b08fd05",
-      "avif_sha256": "e45a8c37a3fa785f3330d53554ddb1f110214920f13675917517485c020f47a1",
+      "etag": "\"1a66c7afeea31fcbcfa2ce421ca024495fec2c44b456011d08f3b844dc903cc6\"",
+      "source_sha256": "3d7433c1a6bec60eb35518cf53c562c8f1346a38a5925f42394b85900da7a924",
+      "avif_sha256": "058d17962340bbda2a9dbb0d4fd6b7759e69c552e30b8d393e1aef0c10d3ac89",
       "settings_rev": 2
     },
     "66737b00e88a389e": {
@@ -828,7 +828,7 @@
     },
     "bf6d1d61f4c01b6f": {
       "url": "https://wekan.fi/wekan-board-views.png",
-      "etag": "\"6b106fb4-38703\"",
+      "etag": "\"6b11e9e7-38703\"",
       "source_sha256": "bb4199ee6c3fd20262bfb7a77ec0ec251d98f8ce0007636cb96db224e9d8eb44",
       "avif_sha256": "b8e67ad749c61f54c3ee83c4be1b9f09a6e424df8974410e509a4e09fb606708",
       "settings_rev": 2
@@ -912,7 +912,7 @@
     },
     "d3a132c4dcabe195": {
       "url": "https://misterdownloadmanager.com/assets/screens/main-dark.webp",
-      "etag": "\"6b10bb49-59de\"",
+      "etag": "\"6b122a1f-59de\"",
       "source_sha256": "b5fa7abe00658abf070e6b1d6d0adf691c266c507ab02e1063629a30fa35c930",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
