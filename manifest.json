@@ -79,7 +79,7 @@
     },
     "12954ef0068f2a80": {
       "url": "https://eyecansee.montinaro.info/img/devices.webp",
-      "etag": "\"6b0b4e98-afd6\"",
+      "etag": "\"6b12fe4a-afd6\"",
       "source_sha256": "fafaa02c7dbe2d99cc2f02ce5de89872ef30621573e4f674b017d7f1de775fba",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
@@ -140,6 +140,13 @@
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
     },
+    "1c1e384cecce2d90": {
+      "url": "https://raw.githubusercontent.com/t-mercier/ai-agents-orchestrator/refs/heads/master/docs/media/light.png",
+      "etag": "\"467fdc8e8cf6a56b14d59a18d19f1627d7b6ec76e7290e6a46a7ce3dba8d6e37\"",
+      "source_sha256": "6e8a38b2ae692d67a3ef7dd4494501088ac6790569c131592e3b5fbc4c20320f",
+      "avif_sha256": "330220064911a04abdeaa9a5df4216c4d9228d13cc668cf4d9fbd40f79adf8e0",
+      "settings_rev": 2
+    },
     "1fc812aa1c2de4b5": {
       "url": "https://i.ibb.co/Pv8XJRM9/vn3.webp",
       "etag": null,
@@ -161,6 +168,13 @@
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
     },
+    "271f87ac670e749f": {
+      "url": "https://raw.githubusercontent.com/t-mercier/ai-agents-orchestrator/refs/heads/master/docs/media/hero.png",
+      "etag": "\"d1069fe632481893c237a7d8b0d693db91625ce9e0d3a3166b22bb94f93dd852\"",
+      "source_sha256": "608d2493afe30f7dbdcfa8c2665688fb4e6a9615862c02311e23b33e69c30d31",
+      "avif_sha256": "97cf0c6317ad047e429628ddfe86997605498f525d4dd8413bc584c6e5fc75bf",
+      "settings_rev": 2
+    },
     "27c18dbeede193d0": {
       "url": "https://raw.githubusercontent.com/RafaelGoulartB/Heronite/main/assets/screenshots/game-settings-proton.webp",
       "etag": "\"fa7d4f7e1a4250580abcc840ef26f868e64a27c20ff02c72312983e13b9a0437\"",
@@ -173,6 +187,13 @@
       "etag": "\"8cb51de01ea5786def0523047c9d818c5ae10bf5c51d76d04cf96af36bc548c2\"",
       "source_sha256": "afb0c960fe8359948d7991d2b3f163b61967d909870c91e1f0629340c00a08d7",
       "avif_sha256": "767fad389d6541811eec9a1509b9e40a07d810594331c571d964f0bf927c9cd5",
+      "settings_rev": 2
+    },
+    "2f12d5d26d2b3f7f": {
+      "url": "https://justin-sky.github.io/ai-art-engine/assets/imgs/ui-layers.webp",
+      "etag": "\"6b07be28-16ac8\"",
+      "source_sha256": "4f88c9f249c17e4f7df95f2df70dde2bd23185853a48d06ca2d018828920646a",
+      "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
     },
     "2fc59d6d02201e55": {
@@ -254,7 +275,7 @@
     },
     "400ba9c851e08e42": {
       "url": "https://misterdownloadmanager.com/assets/screens/progress-dark.webp",
-      "etag": "\"6b122a1e-26d8\"",
+      "etag": "\"6b13f248-26d8\"",
       "source_sha256": "8e0eef7f993ec429fac9d09b4ba5316b526608c165239bed9df934d5f056f914",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
@@ -306,6 +327,13 @@
       "etag": "\"ea840ab15b921554a5ecd2b685ffe5377537bb62a4144ea2c6d5c6b40e34f416\"",
       "source_sha256": "d8b6c860311aa3e98ac3ee5bcb2e79b848f1fcd723b3ed0428683f638c8784e5",
       "avif_sha256": "4680767fffa2301d79870e7df181c5c7630334171479ace3287c9ddf8a23dc08",
+      "settings_rev": 2
+    },
+    "4c18b11c067a41a9": {
+      "url": "https://justin-sky.github.io/ai-art-engine/assets/imgs/film-workbench.webp",
+      "etag": "\"6b07be28-25288\"",
+      "source_sha256": "838ff82c4bc71aeb52121b62289d4ffc4ffd9d34f10f1daf5399d3ab9b057d1a",
+      "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
     },
     "4d3de518147b4c4b": {
@@ -506,7 +534,7 @@
     },
     "7b7e07a856e3e96c": {
       "url": "https://eyecansee.montinaro.info/img/grid.webp",
-      "etag": "\"6b0b4e98-b99e\"",
+      "etag": "\"6b12fe53-b99e\"",
       "source_sha256": "827e02536175a7d2b8c3b687fb113ea6528e7b78e6c3c058dbb3ae4d00d945ea",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
@@ -534,15 +562,22 @@
     },
     "7ff1696ec73089b6": {
       "url": "https://eyecansee.montinaro.info/img/model-3d.webp",
-      "etag": "\"6b0b4e98-2994\"",
+      "etag": "\"6b12fe51-2994\"",
       "source_sha256": "82545d56591dbac9f3c50e4d7fdb505e34063eaeef517cc53ea09cf1ea207254",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
     },
     "80b654072160b839": {
       "url": "https://eyecansee.montinaro.info/img/cad-drawing.webp",
-      "etag": "\"6b0b4e98-3792\"",
+      "etag": "\"6b12fe54-3792\"",
       "source_sha256": "e7fee525250a09062a8cf559f873772d309f3eff70f1bddd5d2907834a89a55d",
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
+    },
+    "82ee83754d8b7035": {
+      "url": "https://github.com/trikko/hackerscad/raw/screenshots/screen-linux.webp",
+      "etag": "\"35cfefeb4580a1bcd499812ffdee8ce90835e586f165bcabf9c93af1c553bf65\"",
+      "source_sha256": "f5054d75fdc03135d87b79fb166aa06290bee8b5546be841a0ce57f18f83dcd5",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
     },
@@ -558,6 +593,13 @@
       "etag": "\"6a99fd88-2365d\"",
       "source_sha256": "ba21d22eaa6873f05cc87118d77651c2c89fd9af0270468ec2202ab7c09e71f0",
       "avif_sha256": "9ca62b4ed430ae264ae9ce5d5a32f8f81875f3001fba2021581a4cfaa11b8731",
+      "settings_rev": 2
+    },
+    "886e9ab2b29f4d22": {
+      "url": "https://raw.githubusercontent.com/AkshitIreddy/AI-Desktop-Pet/refs/heads/master/media/dashboard-characters.png",
+      "etag": "\"b64411a1caef677d6a0c170b4a5479762c2cfa06de72a3c94a41394451a8c0c6\"",
+      "source_sha256": "3ec0b0111570039ec097db5800e12e372e9f944b4742c05917d788f76addb44f",
+      "avif_sha256": "758a8b684d2f594284d8e54f419161cb8d37f1a901820fe053a4aa683f013577",
       "settings_rev": 2
     },
     "8ae377a25c7a0ac7": {
@@ -611,7 +653,7 @@
     },
     "9a63c8dd07c8ac06": {
       "url": "https://eyecansee.montinaro.info/img/video-convert.webp",
-      "etag": "\"6b0b4e98-8a0c\"",
+      "etag": "\"6b12fe4a-8a0c\"",
       "source_sha256": "1b3bf45bc2ad75e53aa8c5941bde5c52684bf1b91d951322d58ec8f480c46235",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
@@ -749,6 +791,13 @@
       "avif_sha256": "a27f433bb3b191045416cf6e8d147e27bfc971aedcf2b6db5f033d11e37c43f3",
       "settings_rev": 2
     },
+    "af90325c870d6685": {
+      "url": "https://justin-sky.github.io/ai-art-engine/assets/imgs/model-provides.webp",
+      "etag": "\"6b07be28-a442\"",
+      "source_sha256": "97383422262fed927c52cfa53fd4b3849f9fdcf481e65b50caeaf948a43b399e",
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
+    },
     "b0afb01e72266560": {
       "url": "https://waveflow.app/screenshots/desktop/immersive-lyrics.webp",
       "etag": "\"adbd519a4226b7a683e67f1bcb46af67\"",
@@ -782,6 +831,13 @@
       "etag": "\"aa93ef58b318a300883700350ac516cb\"",
       "source_sha256": "ca41536ca7081af986e2975a432fc124403783e637b2e39eaec269f12104e64b",
       "avif_sha256": "d89b69bfc65b5ff11740f57500e5e53f48a99c84016ddc1c9eb19a35cf8a2ef9",
+      "settings_rev": 2
+    },
+    "b7c6bfea1cff9513": {
+      "url": "https://raw.githubusercontent.com/t-mercier/ai-agents-orchestrator/refs/heads/master/docs/media/settings.png",
+      "etag": "\"ef774a7c82bfec0157f9cbb3550d73ac5f4e155a17837180e5381910c178a827\"",
+      "source_sha256": "11d8a0fac3a8e3a49d9392364b1df5fd74ca5d861573e28cb97c7aede76b7979",
+      "avif_sha256": "a6bd9ffb02a5a3425545aa08bc2cee437da66230b8be09b1e877a6a195c975d7",
       "settings_rev": 2
     },
     "b7fc23f770a2dd7e": {
@@ -828,7 +884,7 @@
     },
     "bf6d1d61f4c01b6f": {
       "url": "https://wekan.fi/wekan-board-views.png",
-      "etag": "\"6b11e9e7-38703\"",
+      "etag": "\"6b130f86-38703\"",
       "source_sha256": "bb4199ee6c3fd20262bfb7a77ec0ec251d98f8ce0007636cb96db224e9d8eb44",
       "avif_sha256": "b8e67ad749c61f54c3ee83c4be1b9f09a6e424df8974410e509a4e09fb606708",
       "settings_rev": 2
@@ -882,6 +938,13 @@
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
     },
+    "ccb41eaf95feb5ae": {
+      "url": "https://raw.githubusercontent.com/t-mercier/ai-agents-orchestrator/refs/heads/master/docs/media/board.png",
+      "etag": "\"fd58641c3af36cffcb585ec54689a70b4c2664f357dd1688c2e7f4e93e4b55d4\"",
+      "source_sha256": "ef9a2285064182e580bee45ded78fc5db7d27eb0eed3fa77c1ab323690c1623c",
+      "avif_sha256": "4fbbf521e0830fa61e7d177d919425b7bbedfad7583552c3ed8eabe96ddd12b4",
+      "settings_rev": 2
+    },
     "cf68496ea3822103": {
       "url": "https://raw.githubusercontent.com/deta/surf/main/docs/assets/another-split.webp",
       "etag": "\"c89b48af5707d02901193fc8186bb852ebad59390aa9fcee618428359ce005fa\"",
@@ -910,9 +973,16 @@
       "avif_sha256": "208b6e9bd8acd8bcc4cc6e8851a8d3efb87344acc78244c1fe8c4f0c72752727",
       "settings_rev": 2
     },
+    "d29f433d252e1a35": {
+      "url": "https://github.com/trikko/hackerscad/raw/screenshots/planter.webp",
+      "etag": "\"657111e10f426634579196a03026abe26fef6ea3a1a272b6ce837f40ab3fa9b0\"",
+      "source_sha256": "42a2b80df2a7835458fb950c794370ea737f8789ab03205f9c7c54109c11218a",
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
+    },
     "d3a132c4dcabe195": {
       "url": "https://misterdownloadmanager.com/assets/screens/main-dark.webp",
-      "etag": "\"6b122a1f-59de\"",
+      "etag": "\"6b13f246-59de\"",
       "source_sha256": "b5fa7abe00658abf070e6b1d6d0adf691c266c507ab02e1063629a30fa35c930",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
@@ -929,6 +999,13 @@
       "etag": "\"9c0920363d75f846394a76c6c872adff\"",
       "source_sha256": "6d46f147ee4d279ace36b89cec6c9340fa496f96d30c9a6684b44dd549a22e47",
       "avif_sha256": "c4bdfd839420dec21d5f280c42b491999c8103bbf6eb7378cca5aa2d524e288e",
+      "settings_rev": 2
+    },
+    "d61d546f3dba4fd8": {
+      "url": "https://github.com/trikko/hackerscad/raw/screenshots/pillow-block.webp",
+      "etag": "\"368bdb2d3c2618ce1b7982b6bf5edb7bfb574e4373fbc7a0196b21affebcbd75\"",
+      "source_sha256": "5a7f1778feb58d9d00039cadc1a8e8d6aaad616fb7d5b29dea0df00ff013b6eb",
+      "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
     },
     "d8000211fec20b53": {
@@ -966,6 +1043,20 @@
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
     },
+    "dfda035e6ec83843": {
+      "url": "https://raw.githubusercontent.com/topchyan/abcarus/master/assets/screenshots/appstream-main.png",
+      "etag": "\"ca341b175932710c64dfd35dc3e09b32e828f721ae96d8af5dd4ba90dd380748\"",
+      "source_sha256": "d14cfa477e638991b11d689b0dbd217d07d905b3a6e98d32d63bd86e7677a0f2",
+      "avif_sha256": "52093a2254cdf5378055384ce15ce0337ab328223ec19fa9e6d8fa230e57d1e3",
+      "settings_rev": 2
+    },
+    "e0298e9a6b8ca82a": {
+      "url": "https://github.com/trikko/hackerscad/raw/screenshots/sketch.webp",
+      "etag": "\"47beccbc721668a5aea911e536a6f4d6c7d47bae72c7cc45823250b60eb8d5f3\"",
+      "source_sha256": "7d56c16919dba3485b40740637b5aa240a9e0ecedd0be46b8f823e1a1f1f1040",
+      "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
+    },
     "e03c5083223516a8": {
       "url": "https://raw.githubusercontent.com/melo-foundation/melo/main/.github/screenshots/now-playing.png",
       "etag": "\"24394e4fd47d2c6c573bf41449848d0e3099d1a5dde8302f15f68a753c721ef9\"",
@@ -989,7 +1080,7 @@
     },
     "e65faf0d19edcbf0": {
       "url": "https://eyecansee.montinaro.info/img/viewer.webp",
-      "etag": "\"6b0b4e98-52d4\"",
+      "etag": "\"6b12fe54-52d4\"",
       "source_sha256": "33ffde6774be000f0f5ddc0ef72575a60fe044be95b535ead6868759ba450cb3",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
@@ -1013,6 +1104,13 @@
       "etag": "\"fd69ae9ad88224da2b35be08a3e30ceca3d1c283fe728d6a1837fb6bc1b88984\"",
       "source_sha256": "8cd659e41df61192dda2ad887848e7a5dd18c7aee85d5b0ceb067082bc78e09f",
       "avif_sha256": "bbb9dad7401fbe7b788e621b9bc45ccf1acfc4b49724a4dd7fb1f9f4f50848cb",
+      "settings_rev": 2
+    },
+    "e8d33a2c64bf629c": {
+      "url": "https://github.com/kazam0180/Portable-Linux-Apps.github.io/releases/download/screenshots-captured/ai-station.png",
+      "etag": "\"0x8DF2FF50CF4D634\"",
+      "source_sha256": "2353b784aafbdeb3de62777361bc96465d2c67d36c783ff7a65f934524ca9805",
+      "avif_sha256": "e9f86b87dd058e286a819bbfa1f5204d49e703e6fe9a6eb15e26eb262d62bdd3",
       "settings_rev": 2
     },
     "ec1e199ed6999070": {
