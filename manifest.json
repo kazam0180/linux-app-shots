@@ -79,7 +79,7 @@
     },
     "12954ef0068f2a80": {
       "url": "https://eyecansee.montinaro.info/img/devices.webp",
-      "etag": "\"6b12fe53-afd6\"",
+      "etag": "\"6b1698d0-afd6\"",
       "source_sha256": "fafaa02c7dbe2d99cc2f02ce5de89872ef30621573e4f674b017d7f1de775fba",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
@@ -275,7 +275,7 @@
     },
     "400ba9c851e08e42": {
       "url": "https://misterdownloadmanager.com/assets/screens/progress-dark.webp",
-      "etag": "\"6b153b5d-26d8\"",
+      "etag": "\"6b16a29f-26d8\"",
       "source_sha256": "8e0eef7f993ec429fac9d09b4ba5316b526608c165239bed9df934d5f056f914",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
@@ -534,7 +534,7 @@
     },
     "7b7e07a856e3e96c": {
       "url": "https://eyecansee.montinaro.info/img/grid.webp",
-      "etag": "\"6b12fe4a-b99e\"",
+      "etag": "\"6b1698d0-b99e\"",
       "source_sha256": "827e02536175a7d2b8c3b687fb113ea6528e7b78e6c3c058dbb3ae4d00d945ea",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
@@ -562,14 +562,14 @@
     },
     "7ff1696ec73089b6": {
       "url": "https://eyecansee.montinaro.info/img/model-3d.webp",
-      "etag": "\"6b12fe4a-2994\"",
+      "etag": "\"6b1698d0-2994\"",
       "source_sha256": "82545d56591dbac9f3c50e4d7fdb505e34063eaeef517cc53ea09cf1ea207254",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
     },
     "80b654072160b839": {
       "url": "https://eyecansee.montinaro.info/img/cad-drawing.webp",
-      "etag": "\"6b12fe4a-3792\"",
+      "etag": "\"6b1698d0-3792\"",
       "source_sha256": "e7fee525250a09062a8cf559f873772d309f3eff70f1bddd5d2907834a89a55d",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
@@ -653,7 +653,7 @@
     },
     "9a63c8dd07c8ac06": {
       "url": "https://eyecansee.montinaro.info/img/video-convert.webp",
-      "etag": "\"6b12fe4a-8a0c\"",
+      "etag": "\"6b1698d0-8a0c\"",
       "source_sha256": "1b3bf45bc2ad75e53aa8c5941bde5c52684bf1b91d951322d58ec8f480c46235",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
@@ -891,7 +891,7 @@
     },
     "bf6d1d61f4c01b6f": {
       "url": "https://wekan.fi/wekan-board-views.png",
-      "etag": "\"6b14d21d-38703\"",
+      "etag": "\"6b16a1fd-38703\"",
       "source_sha256": "bb4199ee6c3fd20262bfb7a77ec0ec251d98f8ce0007636cb96db224e9d8eb44",
       "avif_sha256": "b8e67ad749c61f54c3ee83c4be1b9f09a6e424df8974410e509a4e09fb606708",
       "settings_rev": 2
@@ -989,7 +989,7 @@
     },
     "d3a132c4dcabe195": {
       "url": "https://misterdownloadmanager.com/assets/screens/main-dark.webp",
-      "etag": "\"6b153b5d-59de\"",
+      "etag": "\"6b16a29f-59de\"",
       "source_sha256": "b5fa7abe00658abf070e6b1d6d0adf691c266c507ab02e1063629a30fa35c930",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
@@ -1087,7 +1087,7 @@
     },
     "e65faf0d19edcbf0": {
       "url": "https://eyecansee.montinaro.info/img/viewer.webp",
-      "etag": "\"6b12fe54-52d4\"",
+      "etag": "\"6b1698d0-52d4\"",
       "source_sha256": "33ffde6774be000f0f5ddc0ef72575a60fe044be95b535ead6868759ba450cb3",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
