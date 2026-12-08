@@ -14,6 +14,13 @@
       "avif_sha256": "20d97189c7c5563476c1e5d4d7e0563673bad27305d4887196631041e411d718",
       "settings_rev": 2
     },
+    "04399d1ab8bd5996": {
+      "url": "https://github.com/rcv11x/silux/raw/master/docs/capturas/sensores.webp",
+      "etag": "\"506ce62ed1157a079bc37b8f3ecea3f2a0795a1da37654c490f45e419dc6b6a7\"",
+      "source_sha256": "54268370fd98101d20f7d14048cffdcc91f49cd5a63f46d7092a795232bb9c55",
+      "avif_sha256": "e9b693138681b62d74ce5fc4f7b62a0834bc208901bdd1aba0586385f9b034ef",
+      "settings_rev": 2
+    },
     "04ae281e038de3a1": {
       "url": "https://media.pinslip.app/03-three-views-tabs.webp",
       "etag": "\"fdce4950b04d0ad2598d2be3dc3653c2\"",
@@ -275,7 +282,7 @@
     },
     "400ba9c851e08e42": {
       "url": "https://misterdownloadmanager.com/assets/screens/progress-dark.webp",
-      "etag": "\"6b16a29f-26d8\"",
+      "etag": "\"6b17ddf0-26d8\"",
       "source_sha256": "8e0eef7f993ec429fac9d09b4ba5316b526608c165239bed9df934d5f056f914",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
@@ -425,6 +432,13 @@
       "etag": "\"a5fa6bff250ce93ed548f368bef089d8f0a220433784ce234d4d354cc3d615bf\"",
       "source_sha256": "12fb71eea7d9eaecc023777153297712efd124972f542be39c660879e9456ef5",
       "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
+    },
+    "61e5f9bd3c1f016b": {
+      "url": "https://github.com/rcv11x/silux/raw/master/docs/capturas/prueba-cpu.webp",
+      "etag": "\"8923722eba614562b04d27c4269028e6a2a3e14ab4ae3c038f062f092a4020da\"",
+      "source_sha256": "470d03b3a041f15d2e8f3d7aa57f849f3b84af152bfa21471d785ba0d5ca0d76",
+      "avif_sha256": "02807ecaa1855322093f3b1bc33d9c5d06a064c4b1b15370d3b967ceef041647",
       "settings_rev": 2
     },
     "6276f3717239d064": {
@@ -891,7 +905,7 @@
     },
     "bf6d1d61f4c01b6f": {
       "url": "https://wekan.fi/wekan-board-views.png",
-      "etag": "\"6b16a1fd-38703\"",
+      "etag": "\"6b180507-38703\"",
       "source_sha256": "bb4199ee6c3fd20262bfb7a77ec0ec251d98f8ce0007636cb96db224e9d8eb44",
       "avif_sha256": "b8e67ad749c61f54c3ee83c4be1b9f09a6e424df8974410e509a4e09fb606708",
       "settings_rev": 2
@@ -952,6 +966,13 @@
       "avif_sha256": "4fbbf521e0830fa61e7d177d919425b7bbedfad7583552c3ed8eabe96ddd12b4",
       "settings_rev": 2
     },
+    "ce81e8d690d24cf0": {
+      "url": "https://github.com/rcv11x/silux/raw/master/docs/capturas/inicio.webp",
+      "etag": "\"55066f41831df9efc2d5ea8fb39798710a853d12191aeebc42eed301d2250f11\"",
+      "source_sha256": "d3747567a2019f92bf8a434fcab1f3160ebe47297140a035ab6f69cabb9e5b0c",
+      "avif_sha256": "5982c036dacf0000bfb246d87f9d6eff5812965bdd60eecf2ebd4b15192c2f8c",
+      "settings_rev": 2
+    },
     "cf68496ea3822103": {
       "url": "https://raw.githubusercontent.com/deta/surf/main/docs/assets/another-split.webp",
       "etag": "\"c89b48af5707d02901193fc8186bb852ebad59390aa9fcee618428359ce005fa\"",
@@ -989,7 +1010,7 @@
     },
     "d3a132c4dcabe195": {
       "url": "https://misterdownloadmanager.com/assets/screens/main-dark.webp",
-      "etag": "\"6b16a29f-59de\"",
+      "etag": "\"6b17ddf0-59de\"",
       "source_sha256": "b5fa7abe00658abf070e6b1d6d0adf691c266c507ab02e1063629a30fa35c930",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
