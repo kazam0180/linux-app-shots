@@ -86,7 +86,7 @@
     },
     "12954ef0068f2a80": {
       "url": "https://eyecansee.montinaro.info/img/devices.webp",
-      "etag": "\"6b18371b-afd6\"",
+      "etag": "\"6b1c07b7-afd6\"",
       "source_sha256": "fafaa02c7dbe2d99cc2f02ce5de89872ef30621573e4f674b017d7f1de775fba",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
@@ -163,8 +163,8 @@
     },
     "20a19ab51c57e0f2": {
       "url": "https://raw.githubusercontent.com/anefzaoui/misterdownloadmanager/main/docs/images/scheduler.webp",
-      "etag": "\"7a03f471a6d1f8951a931f1f461176126ab8468da5c82de98371187ea559efec\"",
-      "source_sha256": "8049f92501dad41ded57fb30038a3e88c85e191de8adb54322dd5abdac97492e",
+      "etag": "\"1ce43c23f7f05e0c5ac873b3776f3637729b143d130ef4f00d3ac04fee7b68ab\"",
+      "source_sha256": "7cd65bb2862646d4d5eee03ef6baa65c86db904835770d54427e3ee961dc6842",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
     },
@@ -282,7 +282,7 @@
     },
     "400ba9c851e08e42": {
       "url": "https://misterdownloadmanager.com/assets/screens/progress-dark.webp",
-      "etag": "\"6b1adf7d-26d8\"",
+      "etag": "\"6b1c1cfe-26d8\"",
       "source_sha256": "8e0eef7f993ec429fac9d09b4ba5316b526608c165239bed9df934d5f056f914",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
@@ -520,8 +520,8 @@
     },
     "704bcda10b09acbe": {
       "url": "https://raw.githubusercontent.com/anefzaoui/misterdownloadmanager/main/docs/images/progress-torrent.webp",
-      "etag": "\"35e0a9550c7efafc73116af2595af99a98e1a961fcfafc7279227e5b4b335887\"",
-      "source_sha256": "cfe5ec9dce31f5e87065d6addf94fa2adf58ed111e676ce8dca779d112a90281",
+      "etag": "\"7515454f903ad8095372d95971c3e2ab15baffca2d93a9bf8399c1a5d199cd2c\"",
+      "source_sha256": "441698de29d471dda296eafd6c9d8592d31865908860c0f52807b0668361f944",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
     },
@@ -548,7 +548,7 @@
     },
     "7b7e07a856e3e96c": {
       "url": "https://eyecansee.montinaro.info/img/grid.webp",
-      "etag": "\"6b18371b-b99e\"",
+      "etag": "\"6b1c07b7-b99e\"",
       "source_sha256": "827e02536175a7d2b8c3b687fb113ea6528e7b78e6c3c058dbb3ae4d00d945ea",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
@@ -576,14 +576,14 @@
     },
     "7ff1696ec73089b6": {
       "url": "https://eyecansee.montinaro.info/img/model-3d.webp",
-      "etag": "\"6b18371b-2994\"",
+      "etag": "\"6b1c07b7-2994\"",
       "source_sha256": "82545d56591dbac9f3c50e4d7fdb505e34063eaeef517cc53ea09cf1ea207254",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
     },
     "80b654072160b839": {
       "url": "https://eyecansee.montinaro.info/img/cad-drawing.webp",
-      "etag": "\"6b18371b-3792\"",
+      "etag": "\"6b1c07bb-3792\"",
       "source_sha256": "e7fee525250a09062a8cf559f873772d309f3eff70f1bddd5d2907834a89a55d",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
@@ -667,7 +667,7 @@
     },
     "9a63c8dd07c8ac06": {
       "url": "https://eyecansee.montinaro.info/img/video-convert.webp",
-      "etag": "\"6b18371f-8a0c\"",
+      "etag": "\"6b1c07b7-8a0c\"",
       "source_sha256": "1b3bf45bc2ad75e53aa8c5941bde5c52684bf1b91d951322d58ec8f480c46235",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
@@ -1010,7 +1010,7 @@
     },
     "d3a132c4dcabe195": {
       "url": "https://misterdownloadmanager.com/assets/screens/main-dark.webp",
-      "etag": "\"6b1adf89-59de\"",
+      "etag": "\"6b1c1cfe-59de\"",
       "source_sha256": "b5fa7abe00658abf070e6b1d6d0adf691c266c507ab02e1063629a30fa35c930",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
@@ -1108,7 +1108,7 @@
     },
     "e65faf0d19edcbf0": {
       "url": "https://eyecansee.montinaro.info/img/viewer.webp",
-      "etag": "\"6b18371b-52d4\"",
+      "etag": "\"6b1c07b7-52d4\"",
       "source_sha256": "33ffde6774be000f0f5ddc0ef72575a60fe044be95b535ead6868759ba450cb3",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
@@ -1157,8 +1157,8 @@
     },
     "eea1f28a9e717c56": {
       "url": "https://raw.githubusercontent.com/anefzaoui/misterdownloadmanager/main/docs/images/add-torrent.webp",
-      "etag": "\"92e3e7e34a3496c82292c14d1b09d2d4fe0989861d5bd8509c32a924e5f4dfed\"",
-      "source_sha256": "a58e0cba1fce9003767a9da67d942c93dec0da1127a12417be25bd98359e1255",
+      "etag": "\"cde21b12eb19310d4fff1104970f7a6d88b9a6dca15e635435d1d3211c5518dd\"",
+      "source_sha256": "eac224df8eb7d2caf105eb2ff780c9a6dbee2db0771c1a436502677be357dbaa",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
     },
