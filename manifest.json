@@ -156,15 +156,15 @@
     },
     "1fc812aa1c2de4b5": {
       "url": "https://i.ibb.co/Pv8XJRM9/vn3.webp",
-      "etag": null,
+      "etag": "\"1402340738\"",
       "source_sha256": "bb23425ddb1a08ca100099042dc57fe07a48ae728876208482a54145eeadc2a9",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
     },
     "20a19ab51c57e0f2": {
       "url": "https://raw.githubusercontent.com/anefzaoui/misterdownloadmanager/main/docs/images/scheduler.webp",
-      "etag": "\"1ce43c23f7f05e0c5ac873b3776f3637729b143d130ef4f00d3ac04fee7b68ab\"",
-      "source_sha256": "7cd65bb2862646d4d5eee03ef6baa65c86db904835770d54427e3ee961dc6842",
+      "etag": "\"40f035b0ebb07a27b1839e6f0b7586b7526fefd885c1c859a216ddeee405fd65\"",
+      "source_sha256": "a8813f824e57eb0bad6c8b55275fedb59fdef53a3e1b347506bd31d4b3f411ec",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
     },
@@ -282,14 +282,14 @@
     },
     "400ba9c851e08e42": {
       "url": "https://misterdownloadmanager.com/assets/screens/progress-dark.webp",
-      "etag": "\"6b1d79e3-26d8\"",
-      "source_sha256": "8e0eef7f993ec429fac9d09b4ba5316b526608c165239bed9df934d5f056f914",
+      "etag": "\"6b1eb9f4-1e68\"",
+      "source_sha256": "29cd82a61c4d484da4f5059a1402690009bf756a6155646ca6189c50c8588cce",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
     },
     "40a29dd5d73e5bcb": {
       "url": "https://i.ibb.co/6cxVJy1H/vn.webp",
-      "etag": null,
+      "etag": "\"3468660056\"",
       "source_sha256": "4b89fc8ff34f3e5dd776c82288378de39e0140e4049a0cae11995eebaef7fdf6",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
@@ -518,10 +518,17 @@
       "avif_sha256": "48566dae2235ac53692f0fe7ca4f60782c948d10060b506b8f2744039be0c760",
       "settings_rev": 2
     },
+    "6e7fec4627d2d7c2": {
+      "url": "https://raw.githubusercontent.com/Christian-Bouhon/libre-dt-lab/refs/heads/main/data/pixmaps/screenshot_en.png",
+      "etag": "\"c327faef84cb5cecb1eb898826e0b39fcec381decf94f06dce1ebf510e26fcf5\"",
+      "source_sha256": "a2cfffad2b4511bd7c0ee0fcf8e96af779b68dfba118a286b2996dc3958d27ee",
+      "avif_sha256": "cd47e387f6fdb16c0897ac7c8b0352bc2b07dc3d1a636e138cd17f081f6a6943",
+      "settings_rev": 2
+    },
     "704bcda10b09acbe": {
       "url": "https://raw.githubusercontent.com/anefzaoui/misterdownloadmanager/main/docs/images/progress-torrent.webp",
-      "etag": "\"7515454f903ad8095372d95971c3e2ab15baffca2d93a9bf8399c1a5d199cd2c\"",
-      "source_sha256": "441698de29d471dda296eafd6c9d8592d31865908860c0f52807b0668361f944",
+      "etag": "\"27eba2703cb2469bf05586cd0d9cb8333269284c8f44d6794da5145e2875c35c\"",
+      "source_sha256": "e973b2030c37f3fa10fe3fdf7d2bcea4314eab9350f85900ee6884dbfd946e70",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
     },
@@ -905,7 +912,7 @@
     },
     "bf6d1d61f4c01b6f": {
       "url": "https://wekan.fi/wekan-board-views.png",
-      "etag": "\"6b1d7dd3-38703\"",
+      "etag": "\"6b1ec51d-38703\"",
       "source_sha256": "bb4199ee6c3fd20262bfb7a77ec0ec251d98f8ce0007636cb96db224e9d8eb44",
       "avif_sha256": "b8e67ad749c61f54c3ee83c4be1b9f09a6e424df8974410e509a4e09fb606708",
       "settings_rev": 2
@@ -1010,8 +1017,8 @@
     },
     "d3a132c4dcabe195": {
       "url": "https://misterdownloadmanager.com/assets/screens/main-dark.webp",
-      "etag": "\"6b1d79e3-59de\"",
-      "source_sha256": "b5fa7abe00658abf070e6b1d6d0adf691c266c507ab02e1063629a30fa35c930",
+      "etag": "\"6b1eb9f4-5670\"",
+      "source_sha256": "e4cb8b29753d2a89899ecc43bf0a29a30c19bb71a8abdfee0ec05c57e546ae7d",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
     },
@@ -1141,6 +1148,13 @@
       "avif_sha256": "e9f86b87dd058e286a819bbfa1f5204d49e703e6fe9a6eb15e26eb262d62bdd3",
       "settings_rev": 2
     },
+    "e901ddcc0e8cf950": {
+      "url": "https://raw.githubusercontent.com/Christian-Bouhon/libre-dt-lab/refs/heads/main/data/pixmaps/screenshot_fr.png",
+      "etag": "\"4ac9ade2b245342e0b711415774bfb26f77b8cf65b8e900db1f5fe8721affcb1\"",
+      "source_sha256": "8796fe1b57928205c07afcd2a560e350d4936fc15336bf4f331a8107acf49c2f",
+      "avif_sha256": "ac09a05ab738d59540b0cb57918fe55d18c6513abb3d7ef69be6768c7534e919",
+      "settings_rev": 2
+    },
     "ec1e199ed6999070": {
       "url": "https://github.com/Onion99/Agro/raw/main/docs/screenshot/desktop_chat.webp",
       "etag": "\"6148ae43c84efc5545596994e2d2aecff9abcfe7d2fbe9c0f45740c06e0a26df\"",
@@ -1157,8 +1171,8 @@
     },
     "eea1f28a9e717c56": {
       "url": "https://raw.githubusercontent.com/anefzaoui/misterdownloadmanager/main/docs/images/add-torrent.webp",
-      "etag": "\"cde21b12eb19310d4fff1104970f7a6d88b9a6dca15e635435d1d3211c5518dd\"",
-      "source_sha256": "eac224df8eb7d2caf105eb2ff780c9a6dbee2db0771c1a436502677be357dbaa",
+      "etag": "\"b48039f638bc3d0fda3b53b588027269a2b30e1daaa2e8158ccfd215464dc623\"",
+      "source_sha256": "929adba5d8715cfeb685c19875147e9d1945b09c9b9f009944f405271d11393c",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
     },
