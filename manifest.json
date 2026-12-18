@@ -198,7 +198,7 @@
     },
     "2f12d5d26d2b3f7f": {
       "url": "https://justin-sky.github.io/ai-art-engine/assets/imgs/ui-layers.webp",
-      "etag": "\"6b07be28-16ac8\"",
+      "etag": "\"6b24d427-16ac8\"",
       "source_sha256": "4f88c9f249c17e4f7df95f2df70dde2bd23185853a48d06ca2d018828920646a",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
@@ -282,7 +282,7 @@
     },
     "400ba9c851e08e42": {
       "url": "https://misterdownloadmanager.com/assets/screens/progress-dark.webp",
-      "etag": "\"6b236521-1e68\"",
+      "etag": "\"6b24b677-1e68\"",
       "source_sha256": "29cd82a61c4d484da4f5059a1402690009bf756a6155646ca6189c50c8588cce",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
@@ -345,7 +345,7 @@
     },
     "4c18b11c067a41a9": {
       "url": "https://justin-sky.github.io/ai-art-engine/assets/imgs/film-workbench.webp",
-      "etag": "\"6b07be28-25288\"",
+      "etag": "\"6b24d427-25288\"",
       "source_sha256": "838ff82c4bc71aeb52121b62289d4ffc4ffd9d34f10f1daf5399d3ab9b057d1a",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
@@ -499,9 +499,9 @@
     },
     "69dc16702e0e5766": {
       "url": "https://raw.githubusercontent.com/klNuno/accshift/main/.github/assets/demo-switch.webp",
-      "etag": "\"ed1176a4e45afe98565eec0566c63fadbe9733eb68bb4b0b3e1066802994b657\"",
-      "source_sha256": "d8ba9075ca184b5d74613b2e96dec67a783a558a161897afef68e2f48b62b0c2",
-      "avif_sha256": "056bd491a6b3b34e7131d84d8b0b1dc80b323dbb5d6258f7809977665204b0a6",
+      "etag": "\"f7218db6c77c5e03aaaca4e501bee6a560241aadf87dbed61d7d8ca1837d969b\"",
+      "source_sha256": "a2502af81baf16a721326d8aff61d89354c37c465920ecd245045d6accbd2378",
+      "avif_sha256": "2a843d2329c16275f2300401369bd3b9d2be67ce5ee229c7bc5a6f9c8d91b3be",
       "settings_rev": 2
     },
     "69f9ff0a6a39abdb": {
@@ -821,7 +821,7 @@
     },
     "af90325c870d6685": {
       "url": "https://justin-sky.github.io/ai-art-engine/assets/imgs/model-provides.webp",
-      "etag": "\"6b07be28-a442\"",
+      "etag": "\"6b24d426-a442\"",
       "source_sha256": "97383422262fed927c52cfa53fd4b3849f9fdcf481e65b50caeaf948a43b399e",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
@@ -926,7 +926,7 @@
     },
     "bf6d1d61f4c01b6f": {
       "url": "https://wekan.fi/wekan-board-views.png",
-      "etag": "\"6b239f62-38703\"",
+      "etag": "\"6b243bfa-38703\"",
       "source_sha256": "bb4199ee6c3fd20262bfb7a77ec0ec251d98f8ce0007636cb96db224e9d8eb44",
       "avif_sha256": "b8e67ad749c61f54c3ee83c4be1b9f09a6e424df8974410e509a4e09fb606708",
       "settings_rev": 2
@@ -1031,7 +1031,7 @@
     },
     "d3a132c4dcabe195": {
       "url": "https://misterdownloadmanager.com/assets/screens/main-dark.webp",
-      "etag": "\"6b236521-5670\"",
+      "etag": "\"6b24b677-5670\"",
       "source_sha256": "e4cb8b29753d2a89899ecc43bf0a29a30c19bb71a8abdfee0ec05c57e546ae7d",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
