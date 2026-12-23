@@ -86,7 +86,7 @@
     },
     "12954ef0068f2a80": {
       "url": "https://eyecansee.montinaro.info/img/devices.webp",
-      "etag": "\"6b279481-afd6\"",
+      "etag": "\"6b27b650-afd6\"",
       "source_sha256": "fafaa02c7dbe2d99cc2f02ce5de89872ef30621573e4f674b017d7f1de775fba",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
@@ -198,7 +198,7 @@
     },
     "2f12d5d26d2b3f7f": {
       "url": "https://justin-sky.github.io/ai-art-engine/assets/imgs/ui-layers.webp",
-      "etag": "\"6b24fc56-16ac8\"",
+      "etag": "\"6b29d34e-16ac8\"",
       "source_sha256": "4f88c9f249c17e4f7df95f2df70dde2bd23185853a48d06ca2d018828920646a",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
@@ -215,6 +215,13 @@
       "etag": "\"efe06f8cf207fa576230723e173d8066bf52ae297d53c7904c3ab6b1766e08ee\"",
       "source_sha256": "a2e6f2fec0d04f0456d7bd7fb797a4ec1828bb8aee0eb6bd6e0a99c26b420918",
       "avif_sha256": "c60258575faa8700bd441fd8c65756d270237dcf700976490fcdb3740cc11ab1",
+      "settings_rev": 2
+    },
+    "33ef3e0a48c7ac3d": {
+      "url": "https://raw.githubusercontent.com/itsmeares/staaash/main/design/Screenshots/desktop-dark.jpg",
+      "etag": "\"c7739a3cdf6e3d426b5083be299df05dd1cd863c0f32ea70a5865d5b0ac48e2b\"",
+      "source_sha256": "283035893a5b8e9f7b77d2ffee0b74ba0ac9c2241ed54c761d533470c6df8143",
+      "avif_sha256": "c869b4ab4735df429e32ea658f201d80149159a0428c7bfa0a876d623d3b5558",
       "settings_rev": 2
     },
     "3469b2ea538818c2": {
@@ -289,7 +296,7 @@
     },
     "400ba9c851e08e42": {
       "url": "https://misterdownloadmanager.com/assets/screens/progress-dark.webp",
-      "etag": "\"6b275962-1e68\"",
+      "etag": "\"6b2b8a1e-1e68\"",
       "source_sha256": "29cd82a61c4d484da4f5059a1402690009bf756a6155646ca6189c50c8588cce",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
@@ -331,9 +338,9 @@
     },
     "480bd635e52548cc": {
       "url": "https://raw.githubusercontent.com/Smooveemaan/FTPeach/master/site/images/palettes/peach-light.webp",
-      "etag": "\"99bf6bdfd3c909e8ba6086ac15e79f997ef929b95082b0f7b8e8b9d52a5c4447\"",
-      "source_sha256": "9b5a779d0632c2f1fc01afaa653094bf54e670cd4f3935ba19bb54203083912f",
-      "avif_sha256": "b859ed766d687378ea1729dd7ad38d446ab9cdbcc6cf5c6531f60fbab0b7d47a",
+      "etag": "\"41b0fb3063436df818eb80153c6c8477b4bc5041445d38dcaf4860c20ccfd3e3\"",
+      "source_sha256": "ad6131b8790dd607f6e8e7554b2b14c418beda2cf3c45487506aac6b158fe4ee",
+      "avif_sha256": "5b5036a217fc1876282bcf1767f2ebeb9d16e5950e197106fee57c6d58e27d49",
       "settings_rev": 2
     },
     "48668a4ebd0d85f7": {
@@ -352,7 +359,7 @@
     },
     "4c18b11c067a41a9": {
       "url": "https://justin-sky.github.io/ai-art-engine/assets/imgs/film-workbench.webp",
-      "etag": "\"6b24fc56-25288\"",
+      "etag": "\"6b29d34e-25288\"",
       "source_sha256": "838ff82c4bc71aeb52121b62289d4ffc4ffd9d34f10f1daf5399d3ab9b057d1a",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
@@ -418,6 +425,13 @@
       "etag": "\"39a5e9faeef9e8950d91d69978aa17072719047afeed0b56d5adb0a575f532ed\"",
       "source_sha256": "b933e4bdc31be63775c2891583f2a93cece2bf8d932d8ccfc0047ccecae43231",
       "avif_sha256": "fec14c332323ce3f83ff0fff0c4df63ae8de76efb7d74fb5559a1baa9c526aa8",
+      "settings_rev": 2
+    },
+    "5830747a6423bd90": {
+      "url": "https://raw.githubusercontent.com/itsmeares/staaash/main/design/Screenshots/home-dark.jpg",
+      "etag": "\"442307b609bb490fbda6a2f1b71e93805a47d9e284f0da385cccb03d76cce2b5\"",
+      "source_sha256": "49ec0ab6a6df6bdadfa1078dfc16bedcb40f1a91915c02683cfc0dfca47eb99d",
+      "avif_sha256": "943c967cb120557c7e1ef78312c5fd189ce07f9f17010922cd55a19af474ae96",
       "settings_rev": 2
     },
     "5bbe5d123cc1139b": {
@@ -492,9 +506,9 @@
     },
     "654f6e7827998315": {
       "url": "https://raw.githubusercontent.com/OpenTubeX/opentubex.github.io/master/src/assets/screenshots/opentubex-3-dark.webp",
-      "etag": "\"ab8d17fe9f08c1a666bf6866ff0ec70155e062be71d13612913f3bde3d6bb452\"",
-      "source_sha256": "a34e3ccaf40113ac648ffcd01eddc3d172f3f2e82364958ca16225a1bf1aa821",
-      "avif_sha256": "e40bf9d81a41de7f8d324720c4477219570fb92b55fbd6d06536974209e86b0e",
+      "etag": "\"bb86de2a6b13376aca9e5276e1204bab2ef1aa461c52a34587d0c33b3d8c0719\"",
+      "source_sha256": "f6148d48b7d708563e5e860b5d3e0d10affafdea0928e1bc732c3aef07719b1b",
+      "avif_sha256": "3ee93860132f44dfbcc77cda3768ff140a1f10f9fc957b01010ab6a6766ce96a",
       "settings_rev": 2
     },
     "66737b00e88a389e": {
@@ -583,7 +597,7 @@
     },
     "7b7e07a856e3e96c": {
       "url": "https://eyecansee.montinaro.info/img/grid.webp",
-      "etag": "\"6b279481-93dc\"",
+      "etag": "\"6b27b650-93dc\"",
       "source_sha256": "d37558ccfd0121e81637ed814fc34d0ba7b12f3d1f46a33211d032685d57bb37",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
@@ -611,14 +625,14 @@
     },
     "7ff1696ec73089b6": {
       "url": "https://eyecansee.montinaro.info/img/model-3d.webp",
-      "etag": "\"6b279481-2994\"",
+      "etag": "\"6b27b650-2994\"",
       "source_sha256": "82545d56591dbac9f3c50e4d7fdb505e34063eaeef517cc53ea09cf1ea207254",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
     },
     "80b654072160b839": {
       "url": "https://eyecansee.montinaro.info/img/cad-drawing.webp",
-      "etag": "\"6b279481-3e16\"",
+      "etag": "\"6b27b650-3e16\"",
       "source_sha256": "bf34d6f21bd3a5c848bdc3fcf5f2cc9d6afcd89b29fc3ef19e92609f6b1f428d",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
@@ -632,9 +646,9 @@
     },
     "86480f0367ca26fa": {
       "url": "https://raw.githubusercontent.com/OpenTubeX/opentubex.github.io/master/src/assets/screenshots/opentubex-2-dark.webp",
-      "etag": "\"5653031aabaf5bec0ee0745f544dc79984f1bf0ecf6fb553f84d951419383274\"",
-      "source_sha256": "e3f7666145c08e1263ea58b09b18a12a8a2315816ddf8749a57147d29221d427",
-      "avif_sha256": "316429099b1569a238b7c67dfaa0c620d8ac011325fe0090533b2adb1acd8f09",
+      "etag": "\"ccade25465b450360d588e4fdd505fca781ad33d087a3a59d19c90f79b30296e\"",
+      "source_sha256": "e68a1840f236437c428d2fc2e92265a72b926e6c067a980259d457825ee8a3b7",
+      "avif_sha256": "d383cb7c657318cd0596006ed7dcc84cf2a6bdadec62220965118d82b8a8f88a",
       "settings_rev": 2
     },
     "86d3ceeafedfce7d": {
@@ -688,9 +702,9 @@
     },
     "98bdbba95a8d739f": {
       "url": "https://raw.githubusercontent.com/OpenTubeX/opentubex.github.io/master/src/assets/screenshots/opentubex-1-dark.webp",
-      "etag": "\"c95af0362187257033bf8dd584f02728e2a7b081a431101f9c993145500c38fe\"",
-      "source_sha256": "ed57df8c32613bce11c0f2ebc52e0769a3abf0a671e57fe3b887fdf865ae4e6e",
-      "avif_sha256": "abf848a66bdcc5421726a8ca57ffb1123b11641d6721ac9244152dcb543712fc",
+      "etag": "\"8e1596697d532248f4b9df0adf68add837536cc2ddeebea5a62803b8d8ab8679\"",
+      "source_sha256": "bf8f94d69b7fe2e0d90e69871d634afa94c3558abc707adcdb788ce97fa3a0bf",
+      "avif_sha256": "ef9894ee9ab58590a1eaeb84621d89779b3c97378cea1f04bea4bf0ef8e0e7b0",
       "settings_rev": 2
     },
     "98bf663a343c6eb6": {
@@ -702,7 +716,7 @@
     },
     "9a63c8dd07c8ac06": {
       "url": "https://eyecansee.montinaro.info/img/video-convert.webp",
-      "etag": "\"6b279481-8ada\"",
+      "etag": "\"6b27b650-8ada\"",
       "source_sha256": "24c288924469702aac7db81d6c0268580b75507f04b77d6237dd8586ee231812",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
@@ -849,7 +863,7 @@
     },
     "af90325c870d6685": {
       "url": "https://justin-sky.github.io/ai-art-engine/assets/imgs/model-provides.webp",
-      "etag": "\"6b24fc56-a442\"",
+      "etag": "\"6b29d351-a442\"",
       "source_sha256": "97383422262fed927c52cfa53fd4b3849f9fdcf481e65b50caeaf948a43b399e",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
@@ -863,9 +877,9 @@
     },
     "b14cd7ea74ae3830": {
       "url": "https://raw.githubusercontent.com/Smooveemaan/FTPeach/master/assets/screenshots/ftpeach-palettes-dark.webp",
-      "etag": "\"4206bfa79d11d54ca1bc234d75e029bec85aaaf1ff52fef07ba55f65a56669dc\"",
-      "source_sha256": "e6afddc2e01daccee2b23603b1e93ce0907ea055ea66627f30f3b697979d9945",
-      "avif_sha256": "043496d34a3f276c88ced750950b3b2c7a446a1404458ca1b2bd4e07c833317f",
+      "etag": "\"40e75651ad09e0a8e79ceaf33f0cefa64db81f0253e21ce064b0763d301706fa\"",
+      "source_sha256": "41c5473b3d78b146ca3b1773710ef5e1dd6ce63f050cb77269668e842d8ff7d8",
+      "avif_sha256": "87da286c15c1c91e1a1c7c8c7c3a92198d6035c888e1a21fe3307bd87772fa7d",
       "settings_rev": 2
     },
     "b30031f17aefe7db": {
@@ -954,7 +968,7 @@
     },
     "bf6d1d61f4c01b6f": {
       "url": "https://wekan.fi/wekan-board-views.png",
-      "etag": "\"6b27252c-38703\"",
+      "etag": "\"6b2a915b-38703\"",
       "source_sha256": "bb4199ee6c3fd20262bfb7a77ec0ec251d98f8ce0007636cb96db224e9d8eb44",
       "avif_sha256": "b8e67ad749c61f54c3ee83c4be1b9f09a6e424df8974410e509a4e09fb606708",
       "settings_rev": 2
@@ -1059,7 +1073,7 @@
     },
     "d3a132c4dcabe195": {
       "url": "https://misterdownloadmanager.com/assets/screens/main-dark.webp",
-      "etag": "\"6b275962-5670\"",
+      "etag": "\"6b2b8a1e-5670\"",
       "source_sha256": "e4cb8b29753d2a89899ecc43bf0a29a30c19bb71a8abdfee0ec05c57e546ae7d",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
@@ -1104,6 +1118,13 @@
       "etag": "\"5f0aa2235ee9055234d1fc9b6ad1595278c643543571d754d996b20eac6db976\"",
       "source_sha256": "419a901b47eaf653bea67de36f492cf3037171763489cfc26d3f746b7892e0d6",
       "avif_sha256": "skipped:no-size-benefit",
+      "settings_rev": 2
+    },
+    "dd1ece718e52760c": {
+      "url": "https://raw.githubusercontent.com/itsmeares/staaash/main/design/Screenshots/share-dark.jpg",
+      "etag": "\"4d9ff5840278f14b7241758877b46314b18c1e1e3e361b5ea7ba6eb365b77c1c\"",
+      "source_sha256": "4ac805473cc3a0659ab5f753be69dc277289059da3c0087ead3415125dbf8fd4",
+      "avif_sha256": "544e10228a7ced99e2b7cf3fa046cfad786ef3fde1b59cbf59cf371023492600",
       "settings_rev": 2
     },
     "deb30daa85d19bb5": {
@@ -1157,7 +1178,7 @@
     },
     "e65faf0d19edcbf0": {
       "url": "https://eyecansee.montinaro.info/img/viewer.webp",
-      "etag": "\"6b279481-535c\"",
+      "etag": "\"6b27b650-535c\"",
       "source_sha256": "96bd1264f7aaec32dad162ce3c12698dce1aa6671d2915cefe6556dec54c22df",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
@@ -1206,9 +1227,9 @@
     },
     "ec4a71196e4265d3": {
       "url": "https://raw.githubusercontent.com/Smooveemaan/FTPeach/master/site/images/palettes/peach-dark.webp",
-      "etag": "\"3a9e68563afac724d207b69b3df09f6b6f5fbb91956c7e4d16c96f3f3be87233\"",
-      "source_sha256": "0f530c5182f573b4162f3cdeaf89e5acbadf74113e3a682abbf087d6567a491b",
-      "avif_sha256": "91e2c295dd1a156ae7b1dad383d0e8184fd3dcddefdb637b61c83a023874468e",
+      "etag": "\"08935ccf41f47f40ff12a803c1864f32330efdea52404eb3996c87856c8e153d\"",
+      "source_sha256": "8bd010f765571463ea9b55366756f08e7139481cbc2f58bccc648c73ab9181a1",
+      "avif_sha256": "172934e6e67f0872930cb8a5faffec0b32115136686f9a3f66bf57c09b248c33",
       "settings_rev": 2
     },
     "ecc36358b0e47ab2": {
