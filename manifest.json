@@ -198,7 +198,7 @@
     },
     "2f12d5d26d2b3f7f": {
       "url": "https://justin-sky.github.io/ai-art-engine/assets/imgs/ui-layers.webp",
-      "etag": "\"6b29d34e-16ac8\"",
+      "etag": "\"6b2f40e5-16ac8\"",
       "source_sha256": "4f88c9f249c17e4f7df95f2df70dde2bd23185853a48d06ca2d018828920646a",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
@@ -296,7 +296,7 @@
     },
     "400ba9c851e08e42": {
       "url": "https://misterdownloadmanager.com/assets/screens/progress-dark.webp",
-      "etag": "\"6b2e3671-1e68\"",
+      "etag": "\"6b2f42c0-1e68\"",
       "source_sha256": "29cd82a61c4d484da4f5059a1402690009bf756a6155646ca6189c50c8588cce",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
@@ -359,7 +359,7 @@
     },
     "4c18b11c067a41a9": {
       "url": "https://justin-sky.github.io/ai-art-engine/assets/imgs/film-workbench.webp",
-      "etag": "\"6b29d34e-25288\"",
+      "etag": "\"6b2f40e5-25288\"",
       "source_sha256": "838ff82c4bc71aeb52121b62289d4ffc4ffd9d34f10f1daf5399d3ab9b057d1a",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
@@ -863,7 +863,7 @@
     },
     "af90325c870d6685": {
       "url": "https://justin-sky.github.io/ai-art-engine/assets/imgs/model-provides.webp",
-      "etag": "\"6b29d34e-a442\"",
+      "etag": "\"6b2f40e5-a442\"",
       "source_sha256": "97383422262fed927c52cfa53fd4b3849f9fdcf481e65b50caeaf948a43b399e",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
@@ -968,7 +968,7 @@
     },
     "bf6d1d61f4c01b6f": {
       "url": "https://wekan.fi/wekan-board-views.png",
-      "etag": "\"6b2e1280-38703\"",
+      "etag": "\"6b2f660d-38703\"",
       "source_sha256": "bb4199ee6c3fd20262bfb7a77ec0ec251d98f8ce0007636cb96db224e9d8eb44",
       "avif_sha256": "b8e67ad749c61f54c3ee83c4be1b9f09a6e424df8974410e509a4e09fb606708",
       "settings_rev": 2
@@ -985,13 +985,6 @@
       "etag": "\"66a459ec7d4ffa5358477134f9727645787557c1ec709942c2508ac31ef15c26\"",
       "source_sha256": "19f5a554e0ec8a825d13aced05e7624b324e70e9a6dbba905d7bf772a87c0e53",
       "avif_sha256": "df742076b90cfc4a4d1ff674df560858266e061b91d0ac811cb75e23d0dd725f",
-      "settings_rev": 2
-    },
-    "c5bbf4d66221be9d": {
-      "url": "https://raw.githubusercontent.com/melo-foundation/melo/main/.github/screenshots/row.png",
-      "etag": "\"5f62912d15e74d831b9bb0f2da2e574f53b945e940d8ea181aa401b67eb38d1d\"",
-      "source_sha256": "2cbce9d78070ca82cbfc93b0d81ce352d0aefda1af758f44b94e37064fd5abc7",
-      "avif_sha256": "3f853f9ce96a0d0273bb3027f8f897f4061125e9229860b661978233a1de517e",
       "settings_rev": 2
     },
     "c612d0e51760a136": {
@@ -1073,7 +1066,7 @@
     },
     "d3a132c4dcabe195": {
       "url": "https://misterdownloadmanager.com/assets/screens/main-dark.webp",
-      "etag": "\"6b2e3671-5670\"",
+      "etag": "\"6b2f42b8-5670\"",
       "source_sha256": "e4cb8b29753d2a89899ecc43bf0a29a30c19bb71a8abdfee0ec05c57e546ae7d",
       "avif_sha256": "skipped:no-size-benefit",
       "settings_rev": 2
@@ -1153,13 +1146,6 @@
       "etag": "\"47beccbc721668a5aea911e536a6f4d6c7d47bae72c7cc45823250b60eb8d5f3\"",
       "source_sha256": "7d56c16919dba3485b40740637b5aa240a9e0ecedd0be46b8f823e1a1f1f1040",
       "avif_sha256": "skipped:no-size-benefit",
-      "settings_rev": 2
-    },
-    "e03c5083223516a8": {
-      "url": "https://raw.githubusercontent.com/melo-foundation/melo/main/.github/screenshots/now-playing.png",
-      "etag": "\"24394e4fd47d2c6c573bf41449848d0e3099d1a5dde8302f15f68a753c721ef9\"",
-      "source_sha256": "37d0da88abdcb668153dca44801ed3662294c20389a32b6d24827bd5b019b4a0",
-      "avif_sha256": "a512440a1b3b71a425f910b005d624692a42768f348954bc9094f4553a34da89",
       "settings_rev": 2
     },
     "e3a5ada83720eb80": {
